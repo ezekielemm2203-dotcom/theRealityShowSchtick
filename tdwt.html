@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TDWT</title>
+</head>
+<body>
+    <h1>TDWT</h1>
+<style>
+        * {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        table, tr, th, td {
+            border: 1px solid #a9a9a9;
+            border-collapse: collapse;
+            text-align: center;
+            padding: 7px;
+        }
+        .mas {
+            background-color: #cfcfcf;
+        }
+        #v {
+            background-color: #e7e703;
+        }
+        #a {
+            background-color: #ff748b;
+        }
+        #c {
+            background-color: #00aeff;
+        }
+        #w {
+            background-color: #000000;
+            color: #ffffff;
+        }
+        .bl {
+            background-color: #a9a9a9;
+        }
+</style>
+<table>
+    <thead>
+        <tr class="mas">
+            <th></th>
+            <th colspan="10">Original Teams</th>
+            <th colspan="12">Merged Team</th>
+        </tr>
+        <tr>
+            <th class="mas">Episode</th>
+            <td>2</td>
+            <td>3</td>
+            <td>4</td>
+            <td>5</td>
+            <td colspan="2">6</td>
+            <td>7</td>
+            <td>8</td>
+            <td colspan="2">9</td>
+            <td colspan="2">10</td>
+            <td>11</td>
+            <td>12</td>
+            <td>13</td>
+            <td>14</td>
+            <td>15</td>
+            <td>16</td>
+        </tr>
+        <tr>
+            <th class="mas">Team</th>
+            <td id="v">Victory</td>
+            <td id="a">Amazon</td>
+            <td id="v">Victory</td>
+            <td id="v">Victory</td>
+            <td id="c" colspan="2">Chris</td>
+            <td id="c">Chris</td>
+            <td id="v">Victory</td>
+            <td id="c">Chris</td>
+            <td id="a">Amazon</td>
+            <td id="w" colspan="2">World</td>
+            <td id="w">World</td>
+            <td id="w">World</td>
+            <td id="w">World</td>
+            <td id="w">World</td>
+            <td id="w">World</td>
+            <td id="w">World</td>
+        </tr>
+        <tr>
+            <th class="mas">Eliminated</th>
+            <td>Ezekiel</td>
+            <td>Sierra</td>
+            <td>Harold</td>
+            <td>DJ</td>
+            <td><i>Tie</i></td>
+            <td>Tyler</td>
+            <td>Owen</td>
+            <td>Leshawna</td>
+            <td>Izzy</td>
+            <td>Cody</td>
+            <td><i>Tie</i></td>
+            <td>Blaineley</td>
+            <td>Courtney</td>
+            <td>Bridgette</td>
+            <td>Duncan</td>
+            <td>Noah</td>
+            <td>Lindsay</td>
+            <td>Gwen</td>
+        </tr>
+        <tr>
+            <th class="mas">Vote</th>
+            <td>5-1</td>
+            <td>4-2</td>
+            <td><i>Quit</i></td>
+            <td>3-1</td>
+            <td>3-3</td>
+            <td>3-1</td>
+            <td>2-1-1-1</td>
+            <td>2-1</td>
+            <td><i>Evacuated</i></td>
+            <td>3-1-1</td>
+            <td>4-4-1</td>
+            <td>4-3</td>
+            <td>7-1</td>
+            <td>3-2-1-1</td>
+            <td>4-2</td>
+            <td>3-2</td>
+            <td>2-1-1</td>
+            <td>2-1</td>
+        </tr>
+        <tr style="border: 4px solid #000;"></tr>
+    </thead>
+    <tbody>
+        <tr>
+            <th class="mas">Heather</th>
+            <td></td>
+            <td>Sierra</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>Cody</td>
+            <td>Blaineley</td>
+            <td>Blaineley</td>
+            <td>Courtney</td>
+            <TD>Bridgette</TD>
+            <td>Duncan</td>
+            <td>Noah</td>
+            <td>Lindsay</td>
+            <td>Gwen</td>
+        </tr>
+        <tr>
+            <th class="mas">Alejandro</th>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>Tyler</td>
+            <td style="background-color: #9f9f9f;"><i>Ineligible</i></td>
+            <td>Owen</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>Blaineley</td>
+            <td>Blaineley</td>
+            <td>Courtney</td>
+            <td>Bridgette</td>
+            <td>Duncan</td>
+            <td>Noah</td>
+            <td>Lindsay</td>
+            <td>Gwen</td>
+        </tr>
+        <tr>
+            <th class="mas">Gwen</th>
+            <td></td>
+            <td>Sierra</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>Cody</td>
+            <td>Courtney</td>
+            <td>Courtney</td>
+            <td>Courtney</td>
+            <td>Heather</td>
+            <td>Alejandro</td>
+            <td>Noah</td>
+            <td>Alejandro</td>
+            <td>Alejandro</td>
+        </tr>
+        <tr>
+            <th class="mas">Lindsay</th>
+            <td>Ezekiel</td>
+            <td></td>
+            <td></td>
+            <td>DJ</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>Leshawna</td>
+            <td></td>
+            <td></td>
+            <td>Courtney</td>
+            <td>Blaineley</td>
+            <td>Courtney</td>
+            <td>Duncan</td>
+            <td>Duncan</td>
+            <td>Alejandro</td>
+            <td>Heather</td>
+            <td colspan="3" class="bl"></td>
+        </tr>
+        <tr>
+            <th class="mas">Noah</th>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>Alejandro</td>
+            <td>Alejandro</td>
+            <td>Alejandro</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>Courtney</td>
+            <td>Courtney</td>
+            <td>Courtney</td>
+            <td>Bridgette</td>
+            <td>Duncan</td>
+            <td>Alejandro</td>
+            <td colspan="4" class="bl"></td>
+        </tr>
+        <tr>
+            <th class="mas">Duncan</th>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>Tyler</td>
+            <td>Tyler</td>
+            <td>Owen</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>Blaineley</td>
+            <td>Courtney</td>
+            <td>Courtney</td>
+            <td>Heather</td>
+            <td>Alejandro</td>
+            <td colspan="4" class="bl"></td>
+        </tr>
+        <tr>
+            <th class="mas">Bridgette</th>
+            <td>Ezekiel</td>
+            <td></td>
+            <td></td>
+            <td>DJ</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>Leshawna</td>
+            <td></td>
+            <td></td>
+            <td>Blaineley</td>
+            <td>Blaineley</td>
+            <td>Courtney</td>
+            <td>Alejandro</td>
+            <td colspan="5" class="bl"></td>
+        </tr>
+        <tr>
+            <th class="mas">Courtney</th>
+            <td></td>
+            <td>Sierra</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>Gwen</td>
+            <td>Gwen</td>
+            <td style="background-color: #9f9f9f;"><i>Ineligible</i></td>
+            <td>Lindsay</td>
+            <td colspan="6" class="bl"></td>
+        </tr>   
+        <tr>
+            <th class="mas">Blaineley</th>
+            <td></td>
+            <td>Courtney</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>Cody</td>
+            <td>Courtney</td>
+            <td style="background-color: #9f9f9f;"><i>Ineligible</i></td>
+            <td colspan="7" class="bl"></td>
+        </tr>
+        <tr>
+            <th class="mas">Cody</th>
+            <td></td>
+            <td>Sierra</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>Courtney</td>
+            <td colspan="8" class="bl"></td>
+        </tr>
+        <tr>
+            <th class="mas">Izzy</th>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>Tyler</td>
+            <td>Tyler</td>
+            <td>Noah</td>
+            <td></td>
+            <td></td>
+            <td colspan="9" class="bl"></td>
+        </tr>
+        <tr>
+            <th class="mas">Leshawna</th>
+            <td>Ezekiel</td>
+            <td></td>
+            <td></td>
+            <td>DJ</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>Lindsay</td>
+            <td colspan="10" class="bl"></td>
+        </tr>
+        <tr>
+            <th class="mas">Owen</th>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>Alejandro</td>
+            <td>Tyler</td>
+            <td>Duncan</td> 
+            <td colspan="11" class="bl"></td>
+        </tr>
+        <tr>
+            <th class="mas">Tyler</th>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>Alejandro</td>
+            <td style="background-color: #9f9f9f;"><i>Ineligible</i></td>
+            <td colspan="12" class="bl"></td>
+        </tr>
+        <tr>
+            <th class="mas">DJ</th>
+            <td>Ezekiel</td>
+            <td></td>
+            <td></td>
+            <td>Leshawna</td>
+            <td colspan="14" class="bl"></td>
+        </tr>
+        <tr>
+            <th class="mas">Harold</th>
+            <td>Ezekiel</td>
+            <td></td>
+            <td></td>
+            <td colspan="15" class="bl"></td>
+        </tr>
+        <tr>
+            <th class="mas">Sierra</th>
+            <td></td>
+            <td>Courtney</td>
+            <td colspan="17" class="bl"></td>
+        </tr>
+        <tr>
+            <th class="mas">Ezekiel</th>
+            <td>Lindsay</td>
+            <td colspan="18" class="bl"></td>
+        </tr>
+    </tbody>
+</table><br><br>
+<table>
+    <thead>
+        <tr class="mas">
+            <th colspan="3">Jury Vote</th>
+        </tr>
+        <tr>
+            <th class="mas">Episode</th>
+            <td colspan="2">18</td>
+        </tr>
+        <tr>
+            <th class="mas">Finalists</th>
+            <td>Heather</td>
+            <td>Alejandro</td>
+        </tr>
+        <tr>
+            <th class="mas">Vote</th>
+            <td colspan="2">16-0</td>
+        </tr>
+        <tr style="border: 4px solid #000"></tr>
+    </thead>
+    <tbody>
+        <tr>
+            <th class="mas">Gwen</th>
+            <td style="background:#48b51e">&#10003;</td>
+            <td></td>
+        </tr>
+        <tr>
+            <th class="mas">Lindsay</th>
+            <td style="background:#48b51e">&#10003;</td>
+            <td></td>
+        </tr>
+        <tr>
+            <th class="mas">Noah</th>
+            <td style="background:#48b51e">&#10003;</td>
+            <td></td>
+        </tr>
+        <tr>
+            <th class="mas">Duncan</th>
+            <td style="background:#48b51e">&#10003;</td>
+            <td></td>
+        </tr>
+        <tr>
+            <th class="mas">Bridgette</th>
+            <td style="background:#48b51e">&#10003;</td>
+            <td></td>
+        </tr>
+        <tr>
+            <th class="mas">Courtney</th>
+            <td style="background:#48b51e">&#10003;</td>
+            <td></td>
+        </tr>
+        <tr>
+            <th class="mas">Blaineley</th>
+            <td style="background:#48b51e">&#10003;</td>
+            <td></td>
+        </tr>
+        <tr>
+            <th class="mas">Cody</th>
+            <td style="background:#48b51e">&#10003;</td>
+            <td></td>
+        </tr>
+        <tr>
+            <th class="mas">Izzy</th>
+            <td style="background:#48b51e">&#10003;</td>
+            <td></td>
+        </tr>
+        <tr>
+            <th class="mas">Leshawna</th>
+            <td style="background:#48b51e">&#10003;</td>
+            <td></td>
+        </tr>
+        <tr>
+            <th class="mas">Owen</th>
+            <td style="background:#48b51e">&#10003;</td>
+            <td></td>
+        </tr>
+        <tr>
+            <th class="mas">Tyler</th>
+            <td style="background:#48b51e">&#10003;</td>
+            <td></td>
+        </tr>
+        <tr>
+            <th class="mas">DJ</th>
+            <td style="background:#48b51e">&#10003;</td>
+            <td></td>
+        </tr>
+        <tr>
+            <th class="mas">Harold</th>
+            <td style="background:#48b51e">&#10003;</td>
+            <td></td>
+        </tr>
+        <tr>
+            <th class="mas">Sierra</th>
+            <td style="background:#48b51e">&#10003;</td>
+            <td></td>
+        </tr>
+        <tr>
+            <th class="mas">Ezekiel</th>
+            <td style="background:#48b51e">&#10003;</td>
+            <td></td>
+        </tr>
+    </tbody>
+</table>
+</body>
+</html>
+

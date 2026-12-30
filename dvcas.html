@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disventure Camp All Stars My Way</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            background: url(tipiskaw.jpg);
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            background-attachment: fixed;
+            font-family: "Rubik";
+            white-space: nowrap;
+        }
+        @font-face {
+            font-family: "Rubik";
+            src: url("fonts/Rubik-V.ttf");
+        }
+        .page {
+            padding: 10px;
+            margin: 20px;
+            background-color: #4f4e4e;
+            opacity: 75%;
+        }
+        table, thead, tr, td, th {
+            border: 1px solid #8f8f8f;
+            border-collapse: collapse;
+            text-align: center;
+            padding: 5px;
+            background-color: #b1b1b1;
+        }
+        table, thead, tr, td {
+            font-weight: 400;
+        }
+        .s {
+            background: linear-gradient(90deg, #29b6c6 50%, #eabc11 50%);
+        }
+        .scr {
+            width: 100%;
+            overflow-x: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <p style="font-size: 35px;"><i>Disventure Camp: All Stars</i></p><br>
+        <h3 style="color: #c9c9c9;">Elimination Order</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th rowspan="2">Contestant</th>
+                    <th colspan="3">Team Affiliation</th>
+                    <th rowspan="2" colspan="2">Finish</th>
+                    <th rowspan="2">Rejoin Status</th>
+                    <th rowspan="2">Votes<br>Against</th>
+                </tr>
+                <tr>
+                    <th>Original Teams</th>
+                    <th>Swapped Team</th>
+                    <th>Merged Team</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td style="text-align: left;"><b>James</b> Costa<br><small>25, Brazilian<br>Disventure Camp 2</small></td>
+                    <td style="background-color: #b23b7f;"><img src="DC3_Magenta_Team_Logo.webp" alt="Magenta_logo"><br>Magenta Team</td>
+                    <td style="background-color: #666666;" colspan="2"></td>
+                    <td colspan="2">1st <b>Voted Out</b><br><small>in "Gone Buck Wild!"</small></td>
+                    <td rowspan="7"><b>Eliminated</b><br><small>in "Last Second Chance"</small></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;"><b>Miriam</b> Foster<br><small>75, Canadian<br>Disventure Camp 2</small></td>
+                    <td style="background-color: #eabc11;"><img src="DC3_Yellow_Team_Logo.webp" alt="Yellow_logo"><br>Yellow Team</td>
+                    <td style="background-color: #666666;" colspan="2"></td>
+                    <td colspan="2">3rd <b>Voted Out</b><br><small>in "Sandbag Sabotage"</small></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;"><b>Aiden</b> Brooks<br><small>22, Canadian<br>Disventure Camp 2</small></td>
+                    <td style="background-color: #29b6c6;"><img src="DC3_Cyan_Team_Logo.webp" alt="Cyan_logo"><br>Cyan Team</td>
+                    <td style="background-color: #b23b7f;"><img src="DC3_Magenta_Team_Logo.webp" alt="Magenta_logo"><br>Magenta Team</td>
+                    <td style="background-color: #666666;"></td>
+                    <td colspan="2">4th <b>Voted Out</b><br><small>in "The Turbulent Triathlon"</small></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;"><b>Jake</b> Hamilton<br><small>27, Canadian<br>Disventure Camp 1</small></td>
+                    <td style="background-color: #b23b7f;"><img src="DC3_Magenta_Team_Logo.webp" alt="Magenta_logo"><br>Magenta Team</td>
+                    <td style="background-color: #eabc11;"><img src="DC3_Yellow_Team_Logo.webp" alt="Yellow_logo"><br>Yellow Team</td>
+                    <td style="background-color: #666666;"></td>
+                    <td colspan="2">5th <b>Voted Out</b><br><small>in "Strike A Chord"</small></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;"><b>Tom</b> Reed<br><small>30, Canadian<br>Disventure Camp 1</small></td>
+                    <td style="background-color: #29b6c6;"><img src="DC3_Cyan_Team_Logo.webp" alt="Cyan_logo"><br>Cyan Team</td>
+                    <td style="background-color: #b23b7f;"><img src="DC3_Magenta_Team_Logo.webp" alt="Magenta_logo"><br>Magenta Team</td>
+                    <td style="background-color: #666666;"></td>
+                    <td colspan="2">6th <b>Voted Out</b><br><small>in "Ball Busters"</small></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;"><b>Yul</b> Kim<br><small>22, South Korean<br>Disventure Camp 2</small></td>
+                    <td style="background-color: #eabc11;"><img src="DC3_Yellow_Team_Logo.webp" alt="Yellow_logo"><br>Yellow Team</td>
+                    <td style="background-color: #29b6c6;"><img src="DC3_Cyan_Team_Logo.webp" alt="Cyan_logo"><br>Cyan Team</td>
+                    <td style="background-color: #666666;"></td>
+                    <td colspan="2">7th <b>Voted Out</b><br><small>in "Give Me Some Space!"</small></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;"><b>Gabby</b> Nowak<br><small>23, Polish<br>Disventure Camp 1</small></td>
+                    <td style="background-color: #29b6c6;"><img src="DC3_Cyan_Team_Logo.webp" alt="Cyan_logo"><br>Cyan Team</td>
+                    <td style="background-color: #29b6c6;"><img src="DC3_Cyan_Team_Logo.webp" alt="Cyan_logo"><br>Cyan Team</td>
+                    <td style="background-color: #666666;"></td>
+                    <td colspan="2">8th <b>Voted Out</b><br><small>in "Slip & Sly"</small></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;"><b>Ellie</b> Parker<br><small>25, American<br>Disventure Camp 1</small></td>
+                    <td style="background-color: #29b6c6;"><img src="DC3_Cyan_Team_Logo.webp" alt="Cyan_logo"><br>Cyan Team</td>
+                    <td style="background-color: #eabc11;"><img src="DC3_Yellow_Team_Logo.webp" alt="Yellow_logo"><br>Yellow Team</td>
+                    <td style="background-color: #14041c; color:#fff"><img src="DC3_Merge_Logo.webp" alt="Merge_logo"><br>Merge</td>
+                    <td>9th <b>Voted Out</b><br><small>in "All's Fair In Love And Paintball"</small></td>
+                    <td rowspan="8"><i>Jury</i></td>
+                    <td rowspan="7">N/A</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;"><b>Connor</b> Blake<br><small>51, Canadian<br>Disventure Camp 2</small></td>
+                    <td style="background-color: #eabc11;"><img src="DC3_Yellow_Team_Logo.webp" alt="Yellow_logo"><br>Yellow Team</td>
+                    <td style="background-color: #eabc11;"><img src="DC3_Yellow_Team_Logo.webp" alt="Yellow_logo"><br>Yellow Team</td>
+                    <td style="background-color: #14041c; color:#fff"><img src="DC3_Merge_Logo.webp" alt="Merge_logo"><br>Merge</td>
+                    <td>10th <b>Voted Out</b><br><small>in "Hungry Like The Wolf"</small></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;"><b>Riya</b> Sharma<br><small>31, Indian<br>Disventure Camp 2</small></td>
+                    <td style="background-color: #eabc11;"><img src="DC3_Yellow_Team_Logo.webp" alt="Yellow_logo"><br>Yellow Team</td>
+                    <td style="background-color: #b23b7f;"><img src="DC3_Magenta_Team_Logo.webp" alt="Magenta_logo"><br>Magenta Team</td>
+                    <td style="background-color: #14041c; color:#fff"><img src="DC3_Merge_Logo.webp" alt="Merge_logo"><br>Merge</td>
+                    <td>11th <b>Voted Out</b><br><small>in "Dis-Vengers"</small></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;"><b>Ally</b> Amber<br><small>21, Canadian<br>Disventure Camp 2</small></td>
+                    <td style="background-color: #b23b7f;"><img src="DC3_Magenta_Team_Logo.webp" alt="Magenta_logo"><br>Magenta Team</td>
+                    <td style="background-color: #eabc11;"><img src="DC3_Yellow_Team_Logo.webp" alt="Yellow_logo"><br>Yellow Team</td>
+                    <td style="background-color: #14041c; color:#fff"><img src="DC3_Merge_Logo.webp" alt="Merge_logo"><br>Merge</td>
+                    <td>12th/13th <b>Voted Out</b><br><small>in "Weight Off Your Shoulders"</small></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;"><b>Hunter</b> Page<br><small>25, Canadian<br>Disventure Camp 2</small></td>
+                    <td style="background-color: #b23b7f;"><img src="DC3_Magenta_Team_Logo.webp" alt="Magenta_logo"><br>Magenta Team</td>
+                    <td style="background-color: #29b6c6;"><img src="DC3_Cyan_Team_Logo.webp" alt="Cyan_logo"><br>Cyan Team</td>
+                    <td style="background-color: #14041c; color:#fff"><img src="DC3_Merge_Logo.webp" alt="Merge_logo"><br>Merge</td>
+                    <td>12th/13th <b>Voted Out</b><br><small>in "Weight Off Your Shoulders"</small></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;"><b>Grett</b> Clark<br><small>23, British<br>Disventure Camp 1</small></td>
+                    <td style="background-color: #eabc11;"><img src="DC3_Yellow_Team_Logo.webp" alt="Yellow_logo"><br>Yellow Team</td>
+                    <td style="background-color: #eabc11;"><img src="DC3_Yellow_Team_Logo.webp" alt="Yellow_logo"><br>Yellow Team</td>
+                    <td style="background-color: #14041c; color:#fff"><img src="DC3_Merge_Logo.webp" alt="Merge_logo"><br>Merge</td>
+                    <td>14th <b>Voted Out</b><br><small>in "Like A Dark Horse"</small></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;"><b>Fiore</b> Ricci<br><small>8, Italian<br>Disventure Camp 1</small></td>
+                    <td style="background-color: #b23b7f;"><img src="DC3_Magenta_Team_Logo.webp" alt="Magenta_logo"><br>Magenta Team</td>
+                    <td style="background-color: #b23b7f;"><img src="DC3_Magenta_Team_Logo.webp" alt="Magenta_logo"><br>Magenta Team</td>
+                    <td style="background-color: #14041c; color:#fff"><img src="DC3_Merge_Logo.webp" alt="Merge_logo"><br>Merge</td>
+                    <td>15th <b>Voted Out</b><br><small>in "Gone Downhill"</small></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;"><b>Lake</b> Müller<br><small>18, German<br>Disventure Camp 2</small></td>
+                    <td style="background-color: #29b6c6;"><img src="DC3_Cyan_Team_Logo.webp" alt="Cyan_logo"><br>Cyan Team</td>
+                    <td style="background-color: #666666;"></td>
+                    <td style="background-color: #14041c; color:#fff"><img src="DC3_Merge_Logo.webp" alt="Merge_logo"><br>Merge</td>
+                    <td>2nd <b>Voted Out</b><br><small>in "H2Oh-No!"</small><br><hr style="background-color: #fff; height: 2px; margin: 5px; ">16th <b>Voted Out</b><br><small>in "State Of Shock"</small></td>
+                    <td><b>Rejoined</b><br><small>in "Last Second Chance"</small></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;"><b>Alec</b> Çelik<br><small>33, British<br>Disventure Camp 1</small></td>
+                    <td style="background-color: #eabc11;"><img src="DC3_Yellow_Team_Logo.webp" alt="Yellow_logo"><br>Yellow Team</td>
+                    <td style="background-color: #29b6c6;"><img src="DC3_Cyan_Team_Logo.webp" alt="Cyan_logo"><br>Cyan Team</td>
+                    <td style="background-color: #14041c; color:#fff"><img src="DC3_Merge_Logo.webp" alt="Merge_logo"><br>Merge</td>
+                    <td colspan="2">17th <b>Voted Out</b><br><small>in "What's Mine Is Mine"</small></td>
+                    <td rowspan="3">N/A</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;"><b>Tess</b> Morgan<br><small>24, Canadian<br>Disventure Camp 2</small></td>
+                    <td style="background-color: #29b6c6;"><img src="DC3_Cyan_Team_Logo.webp" alt="Cyan_logo"><br>Cyan Team</td>
+                    <td style="background-color: #b23b7f;"><img src="DC3_Magenta_Team_Logo.webp" alt="Magenta_logo"><br>Magenta Team</td>
+                    <td style="background-color: #14041c; color:#fff"><img src="DC3_Merge_Logo.webp" alt="Merge_logo"><br>Merge</td>
+                    <td colspan="2"><b>Runner Up</b><br><small>in "Put It To The Sword"</small></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;"><b>Ashley</b> Graham<br><small>24, American<br>Disventure Camp 1</small></td>
+                    <td style="background-color: #b23b7f;"><img src="DC3_Magenta_Team_Logo.webp" alt="Magenta_logo"><br>Magenta Team</td>
+                    <td style="background-color: #29b6c6;"><img src="DC3_Cyan_Team_Logo.webp" alt="Cyan_logo"><br>Cyan Team</td>
+                    <td style="background-color: #14041c; color:#fff"><img src="DC3_Merge_Logo.webp" alt="Merge_logo"><br>Merge</td>
+                    <td colspan="2"><b>Winner</b><br><small>in "Put It To The Sword"</small></td>
+                    <td></td>
+                </tr>
+            </tbody>
+        </table>
+        <br><br>
+        <h3 style="color: #c9c9c9;">Episode Summary</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th colspan="3">Episode</th>
+                    <th colspan="2">Challenge</th>
+                    <th colspan="2">Elimination Trial</th>
+                </tr>
+                <tr>
+                    <th><small>No.<br>Overall</small></th>
+                    <th><small>No. in<br>Season</small></th>
+                    <th><small>Episode Title</small></th>
+                    <th>Reward</th>
+                    <th>Immunity</th>
+                    <th>Team</th>
+                    <th>Eliminated</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th style="padding: 10px;">27</th>
+                    <th>1</th>
+                    <td>"Reach For The Stars"</td>
+                    <td colspan="5" style="background-color: #666666;"></td>
+                </tr>
+                <tr>
+                    <th rowspan="2">28</th>
+                    <th rowspan="2">2</th>
+                    <td rowspan="2">"Gone Buck Wild!"</td>
+                    <td style="background-color: #29b6c6;" rowspan="2"><img src="DC3_Cyan_Team_Logo.webp" alt="Cyan_logo" height="30" width="30"><br>Cyan Team</td>
+                    <td style="background-color: #29b6c6;"><img src="DC3_Cyan_Team_Logo.webp" alt="Cyan_logo" height="30" width="30"><br>Cyan Team</td>
+                    <td style="background-color: #b23b7f;" rowspan="2"><img src="DC3_Magenta_Team_Logo.webp" alt="Magenta_logo" height="30" width="30"><br>Magenta Team</td>
+                    <td rowspan="2">James</td>
+                </tr>
+                <tr>
+                    <td style="background-color: #eabc11;"><img src="DC3_Yellow_Team_Logo.webp" alt="Yellow_logo" height="30" width="30"><br>Yellow Team</td>
+                </tr>
+                <tr>
+                    <th rowspan="2">29</th>
+                    <th rowspan="2">3</th>
+                    <td rowspan="2">"H2Oh-No!"</td>
+                    <td style="background-color: #b23b7f;" rowspan="2"><img src="DC3_Magenta_Team_Logo.webp" alt="Magenta_logo" height="30" width="30"><br>Magenta Team</td>
+                    <td style="background-color: #b23b7f;"><img src="DC3_Magenta_Team_Logo.webp" alt="Magenta_logo" height="30" width="30"><br>Magenta Team</td>
+                    <td style="background-color: #29b6c6;" rowspan="2"><img src="DC3_Cyan_Team_Logo.webp" alt="Cyan_logo" height="30" width="30"><br>Cyan Team</td>
+                    <td rowspan="2">Lake</td>
+                </tr>
+                <tr>
+                    <td style="background-color: #eabc11;"><img src="DC3_Yellow_Team_Logo.webp" alt="Yellow_logo" height="30" width="30"><br>Yellow Team</td>
+                </tr>
+                <tr>
+                    <th rowspan="2">30</th>
+                    <th rowspan="2">4</th>
+                    <td rowspan="2">"Sandbag Sabotage"</td>
+                    <td style="background-color: #b23b7f;" rowspan="2"><img src="DC3_Magenta_Team_Logo.webp" alt="Magenta_logo" height="30" width="30"><br>Magenta Team</td>
+                    <td style="background-color: #b23b7f;"><img src="DC3_Magenta_Team_Logo.webp" alt="Magenta_logo" height="30" width="30"><br>Magenta Team</td>
+                    <td rowspan="2" style="background-color: #eabc11;"><img src="DC3_Yellow_Team_Logo.webp" alt="Yellow_logo" height="30" width="30"><br>Yellow Team</td>
+                    <td rowspan="2">Miriam</td>
+                </tr>
+                <tr>
+                    <td style="background-color: #29b6c6;"><img src="DC3_Cyan_Team_Logo.webp" alt="Cyan_logo" height="30" width="30"><br>Cyan Team</td>
+                </tr>
+                <tr>
+                    <th rowspan="2">31</th>
+                    <th rowspan="2">5</th>
+                    <td rowspan="2">"The Turbulent Triathlon"</td>
+                    <td style="background-color: #eabc11;" rowspan="2"><img src="DC3_Yellow_Team_Logo.webp" alt="Yellow_logo" height="30" width="30"><br>Yellow Team</td>
+                    <td style="background-color: #eabc11;"><img src="DC3_Yellow_Team_Logo.webp" alt="Yellow_logo" height="30" width="30"><br>Yellow Team</td>
+                    <td style="background-color: #b23b7f;" rowspan="2"><img src="DC3_Magenta_Team_Logo.webp" alt="Magenta_logo" height="30" width="30"><br>Magenta Team</td>
+                    <td rowspan="2">Aiden</td>
+                </tr>
+                <tr>
+                    <td style="background-color: #29b6c6;"><img src="DC3_Cyan_Team_Logo.webp" alt="Cyan_logo" height="30" width="30"><br>Cyan Team</td>
+                </tr>
+                <tr>
+                    <th rowspan="2">32</th>
+                    <th rowspan="2">6</th>
+                    <td rowspan="2">"Strike A Chord"</td>
+                    <td style="background-color: #666666;" rowspan="2"></td>
+                    <td style="background-color: #29b6c6;"><img src="DC3_Cyan_Team_Logo.webp" alt="Cyan_logo" height="30" width="30"><br>Cyan Team</td>
+                    <td style="background-color: #eabc11;" rowspan="2"><img src="DC3_Yellow_Team_Logo.webp" alt="Yellow_logo" height="30" width="30"><br>Yellow Team</td>
+                    <td rowspan="2">Jake</td>
+                </tr>
+                <tr>
+                    <td style="background-color: #b23b7f;"><img src="DC3_Magenta_Team_Logo.webp" alt="Magenta_logo" height="30" width="30"><br>Magenta Team</td>
+                </tr>
+                <tr>
+                    <th rowspan="2">33</th>
+                    <th rowspan="2">7</th>
+                    <td rowspan="2">"Ball Busters"</td>
+                    <td style="background-color: #eabc11;" rowspan="2"><img src="DC3_Yellow_Team_Logo.webp" alt="Yellow_logo" height="30" width="30"><br>Yellow Team</td>
+                    <td style="background-color: #eabc11;"><img src="DC3_Yellow_Team_Logo.webp" alt="Yellow_logo" height="30" width="30"><br>Yellow Team</td>
+                    <td style="background-color: #b23b7f;" rowspan="2"><img src="DC3_Magenta_Team_Logo.webp" alt="Magenta_logo" height="30" width="30"><br>Magenta Team</td>
+                    <td rowspan="2">Tom</td>
+                </tr>
+                <tr>
+                    <td style="background-color: #29b6c6;"><img src="DC3_Cyan_Team_Logo.webp" alt="Cyan_logo" height="30" width="30"><br>Cyan Team</td>
+                </tr>
+                <tr>
+                    <th rowspan="2">34</th>
+                    <th rowspan="2">8</th>
+                    <td rowspan="2">"Give Me Some Space!"</td>
+                    <td style="background-color: #eabc11;" rowspan="2"><img src="DC3_Yellow_Team_Logo.webp" alt="Yellow_logo" height="30" width="30"><br>Yellow Team</td>
+                    <td style="background-color: #eabc11;"><img src="DC3_Yellow_Team_Logo.webp" alt="Yellow_logo" height="30" width="30"><br>Yellow Team</td>
+                    <td style="background-color: #29b6c6;" rowspan="2"><img src="DC3_Cyan_Team_Logo.webp" alt="Cyan_logo" height="30" width="30"><br>Cyan Team</td>
+                    <td rowspan="2">Yul</td>
+                </tr>
+                <tr>
+                    <td style="background-color: #b23b7f;"><img src="DC3_Magenta_Team_Logo.webp" alt="Magenta_logo" height="30" width="30"><br>Magenta Team</td>
+                </tr>
+                <tr>
+                    <th rowspan="2">35</th>
+                    <th rowspan="2">9</th>
+                    <td rowspan="2">"Slip & Sly"</td>
+                    <td style="background-color: #666666;" rowspan="2"></td>
+                    <td style="background-color: #b23b7f;" rowspan="2"><img src="DC3_Magenta_Team_Logo.webp" alt="Magenta_logo" height="30" width="30"><br>Magenta Team</td>
+                    <td style="background-color: #29b6c6;"><img src="DC3_Cyan_Team_Logo.webp" alt="Cyan_logo" height="30" width="30"><br>Cyan Team</td>
+                    <td rowspan="2">Gabby</td>
+                </tr>
+                <tr>
+                    <td style="background-color: #eabc11;"><img src="DC3_Yellow_Team_Logo.webp" alt="Yellow_logo" height="30" width="30"><br>Yellow Team</td>
+                </tr>
+                <tr>
+                    <th style="padding: 10px;">36</th>
+                    <th>10</th>
+                    <td>"Last Second Chance"</td>
+                    <td>Lake</td>
+                    <td style="background-color: #666666;" colspan="3"></td>
+                </tr>
+                <tr>
+                    <th>37</th>
+                    <th>11</th>
+                    <td>"Alls' Fair In Love And Paintball"</td>
+                    <td style="background-color: #666666;" rowspan="10"></td>
+                    <td>Alec</td>
+                    <td style="background-color: #14041c; color: #fff;"><img src="DC3_Merge_Logo.webp" alt="Merge_logo" height="30" width="30"><br>Merge</td>
+                    <td>Ellie</td>
+                </tr>
+                <tr>
+                    <th>38</th>
+                    <th>12</th>
+                    <td>"Hungry Like The Wolf"</td>
+                    <td>Hunter</td>
+                    <td style="background-color: #14041c; color: #fff;"><img src="DC3_Merge_Logo.webp" alt="Merge_logo" height="30" width="30"><br>Merge</td>
+                    <td>Connor</td>
+                </tr>
+                <tr>
+                    <th>39</th>
+                    <th>13</th>
+                    <td>"Dis-Vengers"</td>
+                    <td>Ally,<br>Hunter,<br>Tess</td>
+                    <td style="background-color: #14041c; color: #fff;"><img src="DC3_Merge_Logo.webp" alt="Merge_logo" height="30" width="30"><br>Merge</td>
+                    <td>Riya</td>
+                </tr>
+                <tr>
+                    <th>40</th>
+                    <th>14</th>
+                    <td>"Tiktok On The Clock"</td>
+                    <td>Fiore,<br>Grett</td>
+                    <td style="background-color: #14041c; color: #fff;"><img src="DC3_Merge_Logo.webp" alt="Merge_logo" height="30" width="30"><br>Merge</td>
+                    <td><i>None</i></td>
+                </tr>
+                <tr>
+                    <th>41</th>
+                    <th>15</th>
+                    <td>"Weight Off Your Shoudlers"</td>
+                    <td>Grett,<br>Lake</td>
+                    <td style="background-color: #14041c; color: #fff;"><img src="DC3_Merge_Logo.webp" alt="Merge_logo" height="30" width="30"><br>Merge</td>
+                    <td>Ally &<br>Hunter</td>
+                </tr>
+                <tr>
+                    <th>42</th>
+                    <th>16</th>
+                    <td>"Like A Dark Horse"</td>
+                    <td>Ashley</td>
+                    <td style="background-color: #14041c; color: #fff;"><img src="DC3_Merge_Logo.webp" alt="Merge_logo" height="30" width="30"><br>Merge</td>
+                    <td>Grett</td>
+                </tr>
+                <tr>
+                    <th>43</th>
+                    <th>17</th>
+                    <td>"Gone Downhill"</td>
+                    <td>Ashley</td>
+                    <td style="background-color: #14041c; color: #fff;"><img src="DC3_Merge_Logo.webp" alt="Merge_logo" height="30" width="30"><br>Merge</td>
+                    <td>Fiore</td>
+                </tr>
+                <tr>
+                    <th>44</th>
+                    <th>18</th>
+                    <td>"State Of Shock"</td>
+                    <td>Alec</td>
+                    <td style="background-color: #14041c; color: #fff;"><img src="DC3_Merge_Logo.webp" alt="Merge_logo" height="30" width="30"><br>Merge</td>
+                    <td>Lake</td>
+                </tr>
+                <tr>
+                    <th style="padding: 10px;">45</th>
+                    <th>19</th>
+                    <td>"No Vacancy"</td>
+                    <td colspan="4" style="background-color: #666666;"></td>
+                </tr>
+                <tr>
+                    <th style="padding: 10px;">46</th>
+                    <th>20</th>
+                    <td>"What's Mine Is Mine"</td>
+                    <td rowspan="2" style="background-color: #666666;"></td>
+                    <td rowspan="2" style="background-color: #14041c; color: #fff;"><img src="DC3_Merge_Logo.webp" alt="Merge_logo" height="30" width="30"><br>Merge</td>
+                    <td>Alec</td>
+                </tr>
+                <tr>
+                    <th style="padding: 10px;">47</th>
+                    <th>21</th>
+                    <td>"Put To The Sword</td>
+                    <td>Ashley</td>
+                    <td>Tess</td>
+                </tr>
+            </tbody>
+        </table>
+        <br><br>
+        <h3 style="color: #c9c9c9;">Voting History</h3>
+        <div class="scr">
+            <table>
+            <thead>
+                <tr>
+                    <th colspan="4"></th>
+                    <th colspan="3">Original Teams</th>
+                    <th colspan="5">Swapped Teams</th>
+                    <th colspan="10">Merged Team</th>
+                </tr>
+                <tr>
+                    <th colspan="4">Episode</th>
+                    <th>2</th>
+                    <th>3</th>
+                    <th>4</th>
+                    <th>5</th>
+                    <th>6</th>
+                    <th>7</th>
+                    <th>8</th>
+                    <th>9</th>
+                    <th>11</th>
+                    <th>12</th>
+                    <th colspan="2">13</th>
+                    <th>15</th>
+                    <th>16</th>
+                    <th>17</th>
+                    <th>18</th>
+                    <th colspan="2">20</th>
+                </tr>
+                <tr>
+                    <th colspan="4">Eliminated</th>
+                    <td style="background-color: #b23b7f;"><img src="DC3_Magenta_Team_Logo.webp" alt="Magenta_logo"><br>James</td>
+                    <td style="background-color: #29b6c6;"><img src="DC3_Cyan_Team_Logo.webp" alt="Cyan_logo"><br>Lake</td>
+                    <td style="background-color: #eabc11;"><img src="DC3_Yellow_Team_Logo.webp" alt="Yellow_logo"><br>Miriam</td>
+                    <td style="background-color: #b23b7f;"><img src="DC3_Magenta_Team_Logo.webp" alt="Magenta_logo"><br>Aiden</td>
+                    <td style="background-color: #eabc11;"><img src="DC3_Yellow_Team_Logo.webp" alt="Yellow_logo"><br>Jake</td>
+                    <td style="background-color: #b23b7f;"><img src="DC3_Magenta_Team_Logo.webp" alt="Magenta_logo"><br>Tom</td>
+                    <td style="background-color: #29b6c6;"><img src="DC3_Cyan_Team_Logo.webp" alt="Cyan_logo"><br>Yul</td>
+                    <td class="s"><img src="DC3_Cyan_Team_Logo.webp" alt="Cyan_logo"><img src="DC3_Yellow_Team_Logo.webp" alt="Yellow_logo"><br>Gabby</td>
+                    <td style="background-color: #14041c; color: #fff;"><img src="DC3_Merge_Logo.webp" alt="Merge_logo"><br>Ellie</td>
+                    <td style="background-color: #14041c; color: #fff;"><img src="DC3_Merge_Logo.webp" alt="Merge_logo"><br>Connor</td>
+                    <td style="background-color: #14041c; color: #fff;"><img src="DC3_Merge_Logo.webp" alt="Merge_logo"><br><I>Tie</I></td>
+                    <td style="background-color: #14041c; color: #fff;"><img src="DC3_Merge_Logo.webp" alt="Merge_logo"><br>Riya</td>
+                    <td style="background-color: #14041c; color: #fff;"><img src="DC3_Merge_Logo.webp" alt="Merge_logo"><br>Ally & Hunter</td>
+                    <td style="background-color: #14041c; color: #fff;"><img src="DC3_Merge_Logo.webp" alt="Merge_logo"><br>Grett</td>
+                    <td style="background-color: #14041c; color: #fff;"><img src="DC3_Merge_Logo.webp" alt="Merge_logo"><br>Fiore</td>
+                    <td style="background-color: #14041c; color: #fff;"><img src="DC3_Merge_Logo.webp" alt="Merge_logo"><br>Lake</td>
+                    <td colspan="2" style="background-color: #14041c; color: #fff;"><img src="DC3_Merge_Logo.webp" alt="Merge_logo"><br>Alec</td>
+                </tr>
+                <tr style="border-bottom: 4px solid #000;">
+                    <th colspan="4">Vote</th>
+                    <td>5-1</td>
+                    <td>2-0</td>
+                    <td>4-2</td>
+                    <td>3-2</td>
+                    <td>4-1</td>
+                    <td>3-1</td>
+                    <td>4-1</td>
+                    <td>5-2-1</td>
+                    <td>8-3</td>
+                    <td>8-2</td>
+                    <td>3-3-3</td>
+                    <td>5-1-0</td>
+                    <td>5-3</td>
+                    <td>4-3</td>
+                    <td>3-2</td>
+                    <td>3-1</td>
+                    <td colspan="2">5-3-0</td>
+                </tr>
+                <tr>
+                    <th colspan="4">Voter</th>
+                    <th colspan="21">Votes</th>
+                </tr>
+                <tr>
+                    <th style="background-color: #b23b7f; padding: 7px;"></th>
+                    <th style="background-color: #29b6c6; padding: 7px;"></th>
+                    <th style="background-color: #14041c; padding: 7px;"></th>
+                    <th>Ashley</th>
+                    <td>James</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td>Yul</td>
+                    <td>Gabby</td>
+                    <td>Ellie</td>
+                    <td>Connor</td>
+                    <td>Riya</td>
+                    <td><i>Ineligible</i></td>
+                    <td>Ally & Hunter</td>
+                    <td>Grett</td>
+                    <td>Fiore</td>
+                    <td>Lake</td>
+                    <td rowspan="4" style="background-color: #8f8f8f;" colspan="2"></td>
+                </tr>
+                <tr>
+                    <th rowspan="2" style="background-color: #29b6c6;"></th>
+                    <th rowspan="2" style="background-color: #b23b7f;"></th>
+                    <th rowspan="2" style="background-color: #14041c;"></th>
+                    <th rowspan="2">Tess</th>
+                    <td rowspan="2"></td>
+                    <td rowspan="2"><s>Aiden</s></td>
+                    <td rowspan="2"></td>
+                    <td rowspan="2">Aiden</td>
+                    <td rowspan="2"></td>
+                    <td rowspan="2">Tom</td>
+                    <td rowspan="2"></td>
+                    <td rowspan="2"></td>
+                    <td rowspan="2">Fiore</td>
+                    <td rowspan="2">Connor</td>
+                    <td rowspan="2">Alec</td>
+                    <td rowspan="2">Riya</td>
+                    <td rowspan="2">Alec & Fiore</td>
+                    <td>Grett</td>
+                    <td rowspan="2">Fiore</td>
+                    <td rowspan="2">Lake</td>
+                </tr>
+                <tr>
+                    <td>Grett</td>
+                </tr>
+                <tr>
+                    <th style="background-color: #eabc11;"></th>
+                    <th style="background-color: #29b6c6;"></th>
+                    <th style="background-color: #14041c;"></th>
+                    <th>Alec</th>
+                    <td></td>
+                    <td></td>
+                    <td>Miriam</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td>Yul</td>
+                    <td>Connor</td>
+                    <td>Ellie</td>
+                    <td>Connor</td>
+                    <td>Ashley</td>
+                    <td><i>Ineligible</i></td>
+                    <td>Ally & Hunter</td>
+                    <td>Tess</td>
+                    <td>Tess</td>
+                    <td>Lake</td>
+                </tr>
+                <tr>
+                    <th style="background-color: #29b6c6;"></th>
+                    <th style="background-color: #666666;"></th>
+                    <th style="background-color: #14041c;"></th>
+                    <th>Lake</th>
+                    <td></td>
+                    <td><s>Aiden</s></td>
+                    <td colspan="6" style="background-color: #8f8f8f;"></td>
+                    <td>Fiore</td>
+                    <td>Connor</td>
+                    <td>Riya</td>
+                    <td>Riya</td>
+                    <td>Ally & Hunter</td>
+                    <td>Grett</td>
+                    <td>Fiore</td>
+                    <td>Tess</td>
+                    <td style="background-color: #8f8f8f;" colspan="1"></td>
+                    <td>Alec</td>
+                </tr>
+                <tr>
+                    <th style="background-color: #b23b7f;"></th>
+                    <th style="background-color: #b23b7f;"></th>
+                    <th style="background-color: #14041c;"></th>
+                    <th>Fiore</th>
+                    <td>James</td>
+                    <td></td>
+                    <td></td>
+                    <td>Aiden</td>
+                    <td></td>
+                    <td>Tom</td>
+                    <td></td>
+                    <td></td>
+                    <td>Ellie</td>
+                    <td>Connor</td>
+                    <td>Ashley</td>
+                    <td>Ashley</td>
+                    <td>Ally & Hunter</td>
+                    <td>Tess</td>
+                    <td>Tess</td>
+                    <td style="background-color: #8f8f8f;" colspan="2"></td>
+                    <td>Ashley</td>
+                </tr>
+                <tr>
+                    <th style="background-color: #eabc11;"></th>
+                    <th style="background-color: #eabc11;"></th>
+                    <th style="background-color: #14041c;"></th>
+                    <th>Grett</th>
+                    <td></td>
+                    <td></td>
+                    <td>Miriam</td>
+                    <td></td>
+                    <td>Jake</td>
+                    <td></td>
+                    <td></td>
+                    <td>Gabby</td>
+                    <td>Ellie</td>
+                    <td>Connor</td>
+                    <td>Riya</td>
+                    <td>Riya</td>
+                    <td>Ally & Hunter</td>
+                    <td>Tess</td>
+                    <td style="background-color: #8f8f8f;" colspan="3"></td>
+                    <td>Ashley</td>
+                </tr>
+                <tr>
+                    <th style="background-color: #b23b7f;"></th>
+                    <th style="background-color: #29b6c6;"></th>
+                    <th style="background-color: #14041c;"></th>
+                    <th>Hunter</th>
+                    <td>James</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td>Yul</td>
+                    <td>Gabby</td>
+                    <td>Ellie</td>
+                    <td>Connor</td>
+                    <td>Alec</td>
+                    <td>Riya</td>
+                    <td>Alec & Fiore</td>
+                    <td style="background-color: #8f8f8f;" colspan="4"></td>
+                    <td>Alec</td>
+                </tr>
+                <tr>
+                    <th style="background-color: #b23b7f;"></th>
+                    <th style="background-color: #eabc11;"></th>
+                    <th style="background-color: #14041c;"></th>
+                    <th>Ally</th>
+                    <td>James</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td>Jake</td>
+                    <td></td>
+                    <td></td>
+                    <td>Gabby</td>
+                    <td>Ellie</td>
+                    <td>Connor</td>
+                    <td>Alec</td>
+                    <td>Riya</td>
+                    <td>Alec & Fiore</td>
+                    <td style="background-color: #8f8f8f;" colspan="4"></td>
+                    <td>Alec</td>
+                </tr>
+                <tr>
+                    <th style="background-color: #eabc11;"></th>
+                    <th style="background-color: #b23b7f;"></th>
+                    <th style="background-color: #14041c;"></th>
+                    <th>Riya</th>
+                    <td></td>
+                    <td></td>
+                    <td>Miriam</td>
+                    <td>Aiden</td>
+                    <td></td>
+                    <td>Tom</td>
+                    <td></td>
+                    <td></td>
+                    <td>Ellie</td>
+                    <td>Lake</td>
+                    <td>Ashley</td>
+                    <td><i>Ineligible</i></td>
+                    <td style="background-color: #8f8f8f;" colspan="5"></td>
+                    <td>Ashley</td>
+                </tr>
+                <tr>
+                    <th style="background-color: #eabc11;"></th>
+                    <th style="background-color: #eabc11;"></th>
+                    <th style="background-color: #14041c;"></th>
+                    <th>Connor</th>
+                    <td></td>
+                    <td></td>
+                    <td>Yul</td>
+                    <td></td>
+                    <td>Jake</td>
+                    <td></td>
+                    <td></td>
+                    <td>Gabby</td>
+                    <td>Ellie</td>
+                    <td>Lake</td>
+                    <td style="background-color: #8f8f8f;" colspan="7"></td>
+                    <td>Alec</td>
+                </tr>
+                <tr>
+                    <th style="background-color: #29b6c6;"></th>
+                    <th style="background-color: #eabc11;"></th>
+                    <th style="background-color: #14041c;"></th>
+                    <th>Ellie</th>
+                    <td></td>
+                    <td><s>Aiden</s></td>
+                    <td></td>
+                    <td></td>
+                    <td>Jake</td>
+                    <td></td>
+                    <td></td>
+                    <td>Alec</td>
+                    <td>Fiore</td>
+                    <td style="background-color: #8f8f8f;" colspan="8"></td>
+                    <td>Alec</td>
+                </tr>
+                <tr>
+                    <th style="background-color: #29b6c6;"></th>
+                    <th style="background-color: #29b6c6;"></th>
+                    <th colspan="2">Gabby</th>
+                    <td></td>
+                    <td><s>Aiden</s></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td>Yul</td>
+                    <td>Alec</td>
+                    <td style="background-color: #8f8f8f;" colspan="12"></td>
+                </tr>
+                <tr>
+                    <th style="background-color: #eabc11;"></th>
+                    <th style="background-color: #29b6c6;"></th>
+                    <th colspan="2">Yul</th>
+                    <td></td>
+                    <td></td>
+                    <td>Miriam</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td>Gabby</td>
+                    <td style="background-color: #8f8f8f;" colspan="13"></td>
+                </tr>
+                <tr>
+                    <th style="background-color: #29b6c6;"></th>
+                    <th style="background-color: #b23b7f;"></th>
+                    <th colspan="2">Tom</th>
+                    <td></td>
+                    <td>Lake</td>
+                    <td></td>
+                    <td>Fiore</td>
+                    <td></td>
+                    <td>Fiore</td>
+                    <td style="background-color: #8f8f8f;" colspan="14"></td>
+                </tr>
+                <tr>
+                    <th style="background-color: #b23b7f;"></th>
+                    <th style="background-color: #eabc11;"></th>
+                    <th colspan="2">Jake</th>
+                    <td>James</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td>Ally</td>
+                    <td style="background-color: #8f8f8f;" colspan="15"></td>
+                </tr>
+                <tr>
+                    <th style="background-color: #29b6c6;"></th>
+                    <th style="background-color: #b23b7f;"></th>
+                    <th colspan="2">Aiden</th>
+                    <td></td>
+                    <td>Lake</td>
+                    <td></td>
+                    <td>Fiore</td>
+                    <td style="background-color: #8f8f8f;" colspan="16"></td>
+                </tr>
+                <tr>
+                    <th style="background-color: #eabc11;"></th>
+                    <th colspan="3">Miriam</th>
+                    <td></td>
+                    <td></td>
+                    <td>Yul</td>
+                    <td style="background-color: #8f8f8f;" colspan="17"></td>
+                </tr>
+                <tr>
+                    <th style="background-color: #b23b7f;"></th>
+                    <th colspan="3">James</th>
+                    <td>James</td>
+                    <td style="background-color: #8f8f8f;" colspan="19"></td>
+                </tr>
+            </thead>
+        </table>
+        </div>
+    </div>
+</body>
+</html>

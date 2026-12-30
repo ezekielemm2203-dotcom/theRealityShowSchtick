@@ -1,0 +1,1138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disventure Camp 5</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            background: url(vlc.png);
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            background-attachment: fixed;
+            font-family: "Rubik";
+            white-space: nowrap;
+        }
+        @font-face {
+            font-family: "Rubik";
+            src: url("fonts/Rubik-V.ttf");
+        }
+        .evry {
+            padding: 10px;
+            margin: 20px;
+            background-color: #4f4e4e;
+            opacity: 70%;
+        }
+        table, thead, tr, td, th {
+            border: 1px solid #8f8f8f;
+            border-collapse: collapse;
+            text-align: center;
+            padding: 5px;
+            background-color: #b1b1b1;
+        }
+        table, thead, tr, td {
+            font-weight: 400;
+        }
+        .scr {
+            width: 100%;
+            overflow-x: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="evry">
+        <p style="font-size: 35px;"><i>Disventure Camp 5: Fans vs Favorites</i></p><br>
+        <h3 style="color: #c9c9c9;">Elimination Order</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th rowspan="3">Contestant</th>
+                    <th colspan="5">Team Affiliation</th>
+                    <th rowspan="3" colspan="2">Finish</th>
+                    <th rowspan="3">Rescue<Br>Island<br>Status</th>
+                    <th rowspan="3">Votes<br>Against</th>
+                </tr>
+                <tr>
+                    <th rowspan="2">Original<br>Teams</th>
+                    <th rowspan="2">Swapped<br>Teams</th>
+                    <th colspan="3">Merged Team</th>
+                </tr>
+                <tr>
+                    <th><small>Ep. 14</small></th>
+                    <th><small>Ep. 15</small></th>
+                    <th><small>Ep. 16</small></th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td style="text-align: left;"><b>Aubrey</b> Summers<br><small>19, Canadian</small></td>
+                    <td style="background-color: #fbdb17;"><img src="DC5_Fans_Team_Logo.webp" alt="Fans_logo"><br>Fans</td>
+                    <td colspan="4" style="background-color: #666666;"></td>
+                    <td colspan="2">1st <b>Voted Out</b><br><small>in "Total Fanfare"</small></td>
+                    <td rowspan="3"><b>Eliminated</b> in<br><small>in "The Great<br>Ostrich Race"</small></td>
+                    <td>10</td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;"><b>Ernesto</b> Salvatierra<br><small>63, Spanish</small></td>
+                    <td style="background-color: #fbdb17;" colspan="2"><img src="DC5_Fans_Team_Logo.webp" alt="Fans_logo"><br>Fans</td>
+                    <td colspan="3" style="background-color: #666666;"></td>
+                    <td colspan="2">2nd <b>Voted Out</b><br><small>in "Volca-No You Don't!"</small></td>
+                    <td>6</td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;"><b>Manu</b> <br>Tuimaveve<br><small>39, Canadian</small></td>
+                    <td style="background-color: #fbdb17;" colspan="2"><img src="DC5_Fans_Team_Logo.webp" alt="Fans_logo"><br>Fans</td>
+                    <td colspan="3" style="background-color: #666666;"></td>
+                    <td colspan="2">3rd <b>Voted Out</b><br><small>in "Goin' Coconuts"</small></td>
+                    <td>6</td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;"><b>Alec</b> Çelik<br><small>34, British<br>Disventure Camp 1</small></td>
+                    <td style="background-color: #8f289c;" colspan="2"><img src="DC5_Favorites_Team_Logo.webp" alt="Favorites_logo"><br>Favorites</td>
+                    <td colspan="3" style="background-color: #666666;"></td>
+                    <td colspan="2">4th <b>Voted Out</b><br><small>in "Pole It Together"</small></td>
+                    <td><b>Quit</b> in<br><small>in "Pole It<br>Together"</small></td>
+                    <td>12</td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;"><b>Finn</b> Alcott<br><small>18, Australian</small></td>
+                    <td style="background-color: #fbdb17;" colspan="2"><img src="DC5_Fans_Team_Logo.webp" alt="Fans_logo"><br>Fans</td>
+                    <td colspan="3" style="background-color: #666666;"></td>
+                    <td colspan="2">5th <b>Voted Out</b><br><small>in "Carnival of Chaos"</small></td>
+                    <td rowspan="3"><b>Eliminated</b> in<br><small>in "The Great<br>Ostrich Race"</small></td>
+                    <td>5</td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;"><b>Anastasia</b> Sizova<br><small>25, Russian<br>Disventure Camp: Carnival of Chaos</small></td>
+                    <td style="background-color: #8f289c;" colspan="2"><img src="DC5_Favorites_Team_Logo.webp" alt="Favorites_logo"><br>Favorites</td>
+                    <td colspan="3" style="background-color: #666666;"></td>
+                    <td colspan="2">6th <b>Voted Out</b><br><small>in "In Full Bloom"</small></td>
+                    <td>8</td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;"><b>Aiden</b> Brooks<br><small>23, Canadian<br>Disventure Camp 2</small></td>
+                    <td style="background-color: #8f289c;"><img src="DC5_Favorites_Team_Logo.webp" alt="Favorites_logo"><br>Favorites</td>
+                    <td style="background-color: #fbdb17;"><img src="DC5_Fans_Team_Logo.webp" alt="Fans_logo"><br>Fans</td>
+                    <td colspan="3" style="background-color: #666666;"></td>
+                    <td colspan="2">7th <b>Voted Out</b><br><small>in "Upstage Upset"</small></td>
+                    <td>14</td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;"><b>Evie</b> Marlowe<br><small>58, American</small></td>
+                    <td style="background-color: #fbdb17;" colspan="2"><img src="DC5_Fans_Team_Logo.webp" alt="Fans_logo"><br>Fans</td>
+                    <td colspan="3" style="background-color: #666666;"></td>
+                    <td colspan="2">8th <b>Voted Out</b><br><small>in "Line In The Sand"</small></td>
+                    <td><b>Quit</b> in<br><small>in "Line In<br>The Sand"</small></td>
+                    <td>15</td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;"><b>Bruno</b> Valvidieso<br><small>21, American</small></td>
+                    <td style="background-color: #fbdb17;"><img src="DC5_Fans_Team_Logo.webp" alt="Fans_logo"><br>Fans</td>
+                    <td style="background-color: #8f289c;"><img src="DC5_Favorites_Team_Logo.webp" alt="Favorites_logo"><br>Favorites</td>
+                    <td colspan="3" style="background-color: #666666;"></td>
+                    <td colspan="2">10th <b>Voted Out</b><br><small>in "Tipiskaw Gone Wild"</small></td>
+                    <td rowspan="4"><b>Eliminated</b> in<br><small>in "The Great<br>Ostrich Race"</small></td>
+                    <td>4</td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;"><b>Dunia </b>Makiese<br><small>30, Canadian</small></td>
+                    <td style="background-color: #fbdb17;" colspan="2"><img src="DC5_Fans_Team_Logo.webp" alt="Fans_logo"><br>Fans</td>
+                    <td colspan="3" style="background-color: #666666;"></td>
+                    <td colspan="2">11th <b>Voted Out</b><br><small>in "How Low Can You Go"</small></td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;"><b>Ally</b> Amber<br><small>23, Canadian<br>Disventure Camp 2</small></td>
+                    <td style="background-color: #8f289c;" colspan="2"><img src="DC5_Favorites_Team_Logo.webp" alt="Favorites_logo"><br>Favorites</td>
+                    <td colspan="3" style="background-color: #666666;"></td>
+                    <td colspan="2">12th <b>Voted Out</b><br><small>in "Food Fight!"</small></td>
+                    <td>4</td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;"><b>Ara</b> Kwon<br><small>21, American</small></td>
+                    <td style="background-color: #fbdb17;" colspan="2"><img src="DC5_Fans_Team_Logo.webp" alt="Fans_logo"><br>Fans</td>
+                    <td style="background-color: #8aaa00;"><img src="DC5_Merge_Logo.webp" alt="DC5_Merge_Logo"><br>Merge</td>
+                    <td colspan="2" style="background-color: #666666;"></td>
+                    <td>13th <b>Voted Out</b><br><small>in "All Hot Air"</small></td>
+                    <td rowspan="9"><i>Jury</i></td>
+                    <td>7</td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;"><b>Rosa María</b> Rivera<br><small>22, Mexican<br>Disventure Camp 2</small></td>
+                    <td style="background-color: #8f289c;" colspan="2"><img src="DC5_Favorites_Team_Logo.webp" alt="Favorites_logo"><br>Favorites</td>
+                    <td style="background-color: #8aaa00;" colspan="3"><img src="DC5_Merge_Logo.webp" alt="DC5_Merge_Logo"><br>Merge</td>
+                    <td>14th <b>Voted Out</b><br><small>in "Prehistoric Panic"</small></td>
+                    <td rowspan="8">N/A</td>
+                    <td>12</td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;"><b>Tom</b> Reed<br><small>32, Canadian<br>Disventure Camp 1</small></td>
+                    <td style="background-color: #8f289c;" colspan="2"><img src="DC5_Favorites_Team_Logo.webp" alt="Favorites_logo"><br>Favorites</td>
+                    <td style="background-color: #8aaa00;" colspan="3"><img src="DC5_Merge_Logo.webp" alt="DC5_Merge_Logo"><br>Merge</td>
+                    <td>15th <b>Voted Out</b><br><small>in "Testing The Waters"</small></td>
+                    <td>15</td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;"><b>Ren</b> Moraga<br><small>25, American</small></td>
+                    <td style="background-color: #fbdb17;" colspan="2"><img src="DC5_Fans_Team_Logo.webp" alt="Fans_logo"><br>Fans</td>
+                    <td style="background-color: #8aaa00;" colspan="3"><img src="DC5_Merge_Logo.webp" alt="DC5_Merge_Logo"><br>Merge</td>
+                    <td>16th <b>Voted Out</b><br><small>in "Murder At Campbell Manor"</small></td>
+                    <td>9</td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;"><b>Nura</b> Sahal<br><small>28, American</small></td>
+                    <td style="background-color: #fbdb17;" colspan="2"><img src="DC5_Fans_Team_Logo.webp" alt="Fans_logo"><br>Fans</td>
+                    <td style="background-color: #8aaa00;" colspan="3"><img src="DC5_Merge_Logo.webp" alt="DC5_Merge_Logo"><br>Merge</td>
+                    <td>17th <b>Voted Out</b><br><small>in "Going Once, Going Twice"</small></td>
+                    <td>7</td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;"><b>Fiore</b> Ricci<br><small>10, Italian<br>Disventure Camp 1</small></td>
+                    <td style="background-color: #8f289c;" colspan="2"><img src="DC5_Favorites_Team_Logo.webp" alt="Favorites_logo"><br>Favorites</td>
+                    <td style="background-color: #8aaa00;" colspan="3"><img src="DC5_Merge_Logo.webp" alt="DC5_Merge_Logo"><br>Merge</td>
+                    <td>18th <b>Voted Out</b><br><small>in "Red Flag"</small></td>
+                    <td>19</td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;"><b>Gabby</b> Nowak<br><small>25, Polish<br>Disventure Camp 1</small></td>
+                    <td style="background-color: #8f289c;" colspan="2"><img src="DC5_Favorites_Team_Logo.webp" alt="Favorites_logo"><br>Favorites</td>
+                    <td style="background-color: #8aaa00;" colspan="3"><img src="DC5_Merge_Logo.webp" alt="DC5_Merge_Logo"><br>Merge</td>
+                    <td>19th <b>Voted Out</b><br><small>in "Who's Most Likely To..."</small></td>
+                    <td>6</td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;"><b>Spencer</b> Lawrence<br><small>21, British<br>Disventure Camp: Carnival of Chaos</small></td>
+                    <td style="background-color: #8f289c;" colspan="2"><img src="DC5_Favorites_Team_Logo.webp" alt="Favorites_logo"><br>Favorites</td>
+                    <td style="background-color: #8aaa00;" colspan="3"><img src="DC5_Merge_Logo.webp" alt="DC5_Merge_Logo"><br>Merge</td>
+                    <td>20th <b>Voted Out</b><br><small>in "Greek Tragedy"</small></td>
+                    <td>11</td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;"><b>Oliwia</b> Morawska<br><small>23, American</small></td>
+                    <td style="background-color: #fbdb17;" colspan="2"><img src="DC5_Fans_Team_Logo.webp" alt="Fans_logo"><br>Fans</td>
+                    <td style="background-color: #8aaa00;" colspan="3"><img src="DC5_Merge_Logo.webp" alt="DC5_Merge_Logo"><br>Merge</td>
+                    <td>21st <b>Voted Out</b><br><small>in "Creature of the Soluna Lagoon"</small></td>
+                    <td>8</td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;"><b>Benji</b> Hattori<br><small>21, Canadian<br>Disventure Camp: Carnival of Chaos</small></td>
+                    <td style="background-color: #8f289c;" colspan="2"><img src="DC5_Favorites_Team_Logo.webp" alt="Favorites_logo"><br>Favorites</td>
+                    <td colspan="2" style="background-color: #666666;"></td>
+                    <td style="background-color: #8aaa00;"><img src="DC5_Merge_Logo.webp" alt="DC5_Merge_Logo"><br>Merge</td>
+                    <td colspan="2">9th <b>Voted Out</b><br><small>in "Project Runaway"</small><hr style="background-color: #fff; height: 2px; margin: 7px auto;">22nd <b>Voted Out</b><br><small>in "What's The Verdict?"</small></td>
+                    <td><b>Rejoined</b><br><small>in "The Great<br>Ostrich Race"</small></td>
+                    <td>8</td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;"><b>Lake</b> Müller<br><small>19, German<br>Disventure Camp 2</small></td>
+                    <td style="background-color: #8f289c;" colspan="2"><img src="DC5_Favorites_Team_Logo.webp" alt="Favorites_logo"><br>Favorites</td>
+                    <td style="background-color: #8aaa00;" colspan="3"><img src="DC5_Merge_Logo.webp" alt="DC5_Merge_Logo"><br>Merge</td>
+                    <td colspan="2">TBA</td>
+                    <td rowspan="3">N/A</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;"><b>Natalia</b> Baez<br><small>28, American<br>Disventure Camp: Carnival of Chaos</small></td>
+                    <td style="background-color: #8f289c;" colspan="2"><img src="DC5_Favorites_Team_Logo.webp" alt="Favorites_logo"><br>Favorites</td>
+                    <td style="background-color: #8aaa00;" colspan="3"><img src="DC5_Merge_Logo.webp" alt="DC5_Merge_Logo"><br>Merge</td>
+                    <td colspan="2">TBA</td>
+                    <td>7</td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;"><b>Sam</b> Thitivoranan<br><small>27, American</small></td>
+                    <td style="background-color: #fbdb17;" colspan="2"><img src="DC5_Fans_Team_Logo.webp" alt="Fans_logo"><br>Fans</td>
+                    <td style="background-color: #8aaa00;" colspan="3"><img src="DC5_Merge_Logo.webp" alt="DC5_Merge_Logo"><br>Merge</td>
+                    <td colspan="2">TBA</td>
+                    <td>2</td>
+                </tr>
+            </tbody>
+        </table>
+        <br><br>
+        <h3 style="color: #c9c9c9;">Episode Summary</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th colspan="3">Episode</th>
+                    <th rowspan="2">Original Release</th>
+                    <th colspan="2">Challenge</th>
+                    <th colspan="2">Elimination Trial</th>
+                </tr>
+                <tr>
+                    <th><small>No.<br>Overall</small></th>
+                    <th><small>No. in<br>Season</small></th>
+                    <th><small>Episode Title</small></th>
+                    <th>Reward</th>
+                    <th>Immunity</th>
+                    <th>Team</th>
+                    <th>Eliminated</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th>74</th>
+                    <th>1</th>
+                    <td>"Total Fanfare"</td>
+                    <td>January 17, 2026</td>
+                    <td style="background-color: #8f289c;" colspan="2"><img src="DC5_Favorites_Team_Logo.webp" alt="Favorites_logo"><br>Favorites</td>
+                    <td style="background-color: #fbdb17;"><img src="DC5_Fans_Team_Logo.webp" alt="Fans_logo"><br>Fans</td>
+                    <td>Aubrey</td>
+                </tr>
+                <tr>
+                    <th>75</th>
+                    <th>2</th>
+                    <td>"On The Ropes"</td>
+                    <td>January 31, 2026</td>
+                    <td style="background-color: #fbdb17;" colspan="2"><img src="DC5_Fans_Team_Logo.webp" alt="Fans_logo"><br>Fans</td>
+                    <td style="background-color: #8f289c;"><img src="DC5_Favorites_Team_Logo.webp" alt="Favorites_logo"><br>Favorites</td>
+                    <td><i>Team<br>Swap</i></td>
+                </tr>
+                <tr>
+                    <th>76</th>
+                    <th>3</th>
+                    <td>"Volca-No You Don't!"</td>
+                    <td>February 14, 2026</td>
+                    <td style="background-color: #666666;" rowspan="12"></td>
+                    <td style="background-color: #8f289c;"><img src="DC5_Favorites_Team_Logo.webp" alt="Favorites_logo"><br>Favorites</td>
+                    <td style="background-color: #fbdb17;"><img src="DC5_Fans_Team_Logo.webp" alt="Fans_logo"><br>Fans</td>
+                    <td>Ernesto</td>
+                </tr>
+                <tr>
+                    <th>77</th>
+                    <th>4</th>
+                    <td>"Goin' Coconuts"</td>
+                    <td>February 28, 2026</td>
+                    <td style="background-color: #8f289c;"><img src="DC5_Favorites_Team_Logo.webp" alt="Favorites_logo"><br>Favorites</td>
+                    <td style="background-color: #fbdb17;"><img src="DC5_Fans_Team_Logo.webp" alt="Fans_logo"><br>Fans</td>
+                    <td>Manu</td>
+                </tr>
+                <tr>
+                    <th>78</th>
+                    <th>5</th>
+                    <td>"Pole It Together"</td>
+                    <td>March 14, 2026</td>
+                    <td style="background-color: #fbdb17;"><img src="DC5_Fans_Team_Logo.webp" alt="Fans_logo"><br>Fans</td>
+                    <td style="background-color: #8f289c;"><img src="DC5_Favorites_Team_Logo.webp" alt="Favorites_logo"><br>Favorites</td>
+                    <td>Alec</td>
+                </tr>
+                <tr>
+                    <th>79</th>
+                    <th>6</th>
+                    <td>"Carnival of Chaos"</td>
+                    <td>March 28, 2026</td>
+                    <td style="background-color: #8f289c;"><img src="DC5_Favorites_Team_Logo.webp" alt="Favorites_logo"><br>Favorites</td>
+                    <td style="background-color: #fbdb17;"><img src="DC5_Fans_Team_Logo.webp" alt="Fans_logo"><br>Fans</td>
+                    <td>Finn</td>
+                </tr>
+                <tr>
+                    <th>80</th>
+                    <th>7</th>
+                    <td>"In Full Bloom"</td>
+                    <td>April 11, 2026</td>
+                    <td style="background-color: #fbdb17;"><img src="DC5_Fans_Team_Logo.webp" alt="Fans_logo"><br>Fans</td>
+                    <td style="background-color: #8f289c;"><img src="DC5_Favorites_Team_Logo.webp" alt="Favorites_logo"><br>Favorites</td>
+                    <td>Anastasia</td>
+                </tr>
+                <tr>
+                    <th>81</th>
+                    <th>8</th>
+                    <td>"Upstage Upset"</td>
+                    <td>April 25, 2026</td>
+                    <td style="background-color: #8f289c;"><img src="DC5_Favorites_Team_Logo.webp" alt="Favorites_logo"><br>Favorites</td>
+                    <td style="background-color: #fbdb17;"><img src="DC5_Fans_Team_Logo.webp" alt="Fans_logo"><br>Fans</td>
+                    <td>Aiden</td>
+                </tr>
+                <tr>
+                    <th>82</th>
+                    <th>9</th>
+                    <td>"Line In The Sand"</td>
+                    <td>May 9, 2026</td>
+                    <td style="background-color: #8f289c;"><img src="DC5_Favorites_Team_Logo.webp" alt="Favorites_logo"><br>Favorites</td>
+                    <td style="background-color: #fbdb17;"><img src="DC5_Fans_Team_Logo.webp" alt="Fans_logo"><br>Fans</td>
+                    <td>Evie</td>
+                </tr>
+                <tr>
+                    <th>83</th>
+                    <th>10</th>
+                    <td>"Project Runaway"</td>
+                    <td>May 22, 2026</td>
+                    <td style="background-color: #fbdb17;"><img src="DC5_Fans_Team_Logo.webp" alt="Fans_logo"><br>Fans</td>
+                    <td style="background-color: #8f289c;"><img src="DC5_Favorites_Team_Logo.webp" alt="Favorites_logo"><br>Favorites</td>
+                    <td>Benji</td>
+                </tr>
+                <tr>
+                    <th>84</th>
+                    <th>11</th>
+                    <td>"Tipiskaw Gone Wild"</td>
+                    <td>June 6, 2026</td>
+                    <td style="background-color: #fbdb17;"><img src="DC5_Fans_Team_Logo.webp" alt="Fans_logo"><br>Fans</td>
+                    <td style="background-color: #8f289c;"><img src="DC5_Favorites_Team_Logo.webp" alt="Favorites_logo"><br>Favorites</td>
+                    <td>Bruno</td>
+                </tr>
+                <tr>
+                    <th>85</th>
+                    <th>12</th>
+                    <td>"How Low Can You Go"</td>
+                    <td>June 20, 2026</td>
+                    <td style="background-color: #8f289c;"><img src="DC5_Favorites_Team_Logo.webp" alt="Favorites_logo"><br>Favorites</td>
+                    <td style="background-color: #fbdb17;"><img src="DC5_Fans_Team_Logo.webp" alt="Fans_logo"><br>Fans</td>
+                    <td>Dunia</td>
+                </tr>
+                <tr>
+                    <th>86</th>
+                    <th>13</th>
+                    <td>"Food Fight!"</td>
+                    <td>July 4, 2026</td>
+                    <td style="background-color: #fbdb17;"><img src="DC5_Fans_Team_Logo.webp" alt="Fans_logo"><br>Fans</td>
+                    <td style="background-color: #8f289c;"><img src="DC5_Favorites_Team_Logo.webp" alt="Favorites_logo"><br>Favorites</td>
+                    <td>Ally</td>
+                </tr>
+                <tr>
+                    <th>87</th>
+                    <th>14</th>
+                    <td>"All Hot Air"</td>
+                    <td>July 18, 2026</td>
+                    <td>Lake, Tom</td>
+                    <td style="background-color: #8aaa00;"><img src="DC5_Merge_Logo.webp" alt="DC5_Merge_Logo"><br>Merge</td>
+                    <td>Ara</td>
+                </tr>
+                <tr>
+                    <th style="padding: 15px;">88</th>
+                    <th>15</th>
+                    <td>"The Great Ostrich Race"</td>
+                    <td>August 1, 2026</td>
+                    <td>Benji</td>
+                    <td style="background-color: #666666;" colspan="3"></td>
+                </tr>
+                <tr>
+                    <th>89</th>
+                    <th>16</th>
+                    <td>"Prehistoric Panic"</td>
+                    <td>August 15, 2026</td>
+                    <td style="background-color: #666666;" rowspan="8"></td>
+                    <td>Fiore,<br>Natalia,<br>Ren</td>
+                    <td rowspan="7" style="background-color: #8aaa00;"><img src="DC5_Merge_Logo.webp" alt="DC5_Merge_Logo"><br>Merge</td>
+                    <td>Rosa María</td>
+                </tr>
+                <tr>
+                    <th style="padding: 15px;">90</th>
+                    <th>17</th>
+                    <td>"Testing The Waters"</td>
+                    <td>August 29, 2026</td>
+                    <td>Lake</td>
+                    <td>Tom</td>
+                </tr>
+                <tr>
+                    <th style="padding: 15px;">91</th>
+                    <th>18</th>
+                    <td>"Murder At Campbell Manor"</td>
+                    <td>September 12, 2026</td>
+                    <td>Benji</td>
+                    <td>Ren</td>
+                </tr>
+                <tr>
+                    <th style="padding: 15px;">92</th>
+                    <th>19</th>
+                    <td>"Going Once, Going Twice"</td>
+                    <td>September 26, 2026</td>
+                    <td>Gabby</td>
+                    <td>Nura</td>
+                </tr>
+                <tr>
+                    <th style="padding: 15px;">93</th>
+                    <th>20</th>
+                    <td>"Red Flag"</td>
+                    <td>October 10, 2026</td>
+                    <td>Gabby,<br>Lake </td>
+                    <td>Fiore</td>
+                </tr>
+                <tr>
+                    <th style="padding: 15px;">94</th>
+                    <th>21</th>
+                    <td>"Who's Most Likely To..."</td>
+                    <td>October 24, 2026</td>
+                    <td>Natalia</td>
+                    <td>Gabby</td>
+                </tr>
+                <tr>
+                    <th style="padding: 15px;">95</th>
+                    <th>22</th>
+                    <td>"Greek Tragedy"</td>
+                    <td>November 7, 2026</td>
+                    <td>Oliwia</td>
+                    <td>Spencer</td>
+                </tr>
+                <tr>
+                    <th style="padding: 15px;">96</th>
+                    <th>23</th>
+                    <td>"Last Resort"</td>
+                    <td>November 28, 2026</td>
+                    <td style="background-color: #666666; border-left: 3px solid #666666; border-right: 2px solid #666666;" colspan="3"></td>
+                </tr>
+                <tr>
+                    <th style="padding: 15px;">97</th>
+                    <th>24</th>
+                    <td>"Creature of the Soluna Lagoon"</td>
+                    <td>December 12, 2026</td>
+                    <td style="background-color: #666666; border-top: 3px solid #666666;" rowspan="3"></td>
+                    <td>Lake</td>
+                    <td rowspan="3" style="background-color: #8aaa00;"><img src="DC5_Merge_Logo.webp" alt="DC5_Merge_Logo"><br>Merge</td>
+                    <td>Oliwia</td>
+                </tr>
+                <tr>
+                    <th style="padding: 15px;">98</th>
+                    <th>25</th>
+                    <td>"What's The Verdict?"</td>
+                    <td>December 26, 2026</td>
+                    <td>Sam</td>
+                    <td>Benji</td>
+                </tr>
+                <tr>
+                    <th style="padding: 15px;">99</th>
+                    <th>26</th>
+                    <td>"Towering The End"</td>
+                    <td>January 16, 2026</td>
+                    <td>TBA</td>
+                    <td>TBA</td>
+                </tr>
+            </tbody>
+        </table> 
+        <br><br>
+        <h3 style="color: #c9c9c9;">Voting History</h3>
+        <div class="scr">
+            <table>
+            <thead>
+                <tr>
+                    <th colspan="4"></th>
+                    <th colspan="2">Original Teams</th>
+                    <th colspan="13">Swapped Teams</th>
+                    <th colspan="14">Merged Team</th>
+                </tr>
+                <tr>
+                    <th colspan="4">Episode</th>
+                    <th>1</th>
+                    <th>2</th>
+                    <th>3</th>
+                    <th>4</th>
+                    <th colspan="3">5</th>
+                    <th>6</th>
+                    <th>7</th>
+                    <th>8</th>
+                    <th>9</th>
+                    <th>10</th>
+                    <th>11</th>
+                    <th>12</th>
+                    <th>13</th>
+                    <th>14</th>
+                    <th>16</th>
+                    <th>17</th>
+                    <th>18</th>
+                    <th>19</th>
+                    <th>20</th>
+                    <th colspan="2">21</th>
+                    <th>22</th>
+                    <th>24</th>
+                    <th>25</th>
+                    <th colspan="3">26</th>
+                </tr>
+                <tr>
+                    <th colspan="4">Eliminated</th>
+                    <td style="background-color: #fbdb17;"><img src="DC5_Fans_Team_Logo.webp" alt="Fans_logo"><br>Aubrey</td>
+                    <td style="background-color: #8f289c;"><img src="DC5_Favorites_Team_Logo.webp" alt="Favorites_logo"><br><i>Team<br>Swap</i></td>
+                    <td style="background-color: #fbdb17;"><img src="DC5_Fans_Team_Logo.webp" alt="Fans_logo"><br>Ernesto</td>
+                    <td style="background-color: #fbdb17;"><img src="DC5_Fans_Team_Logo.webp" alt="Fans_logo"><br>Manu</td>
+                    <td colspan="2"><i>Tie</i></td>
+                    <td style="background-color: #8f289c;"><img src="DC5_Favorites_Team_Logo.webp" alt="Favorites_logo"><br>Alec</td>
+                    <td style="background-color: #fbdb17;"><img src="DC5_Fans_Team_Logo.webp" alt="Fans_logo"><br>Finn</td>
+                    <td style="background-color: #8f289c;"><img src="DC5_Favorites_Team_Logo.webp" alt="Favorites_logo"><br>Anastasia</td>
+                    <td style="background-color: #fbdb17;"><img src="DC5_Fans_Team_Logo.webp" alt="Fans_logo"><br>Aiden</td>
+                    <td style="background-color: #fbdb17;"><img src="DC5_Fans_Team_Logo.webp" alt="Fans_logo"><br>Evie</td>
+                    <td style="background-color: #8f289c;"><img src="DC5_Favorites_Team_Logo.webp" alt="Favorites_logo"><br>Benji</td>
+                    <td style="background-color: #8f289c;"><img src="DC5_Favorites_Team_Logo.webp" alt="Favorites_logo"><br>Bruno</td>
+                    <td style="background-color: #fbdb17;"><img src="DC5_Fans_Team_Logo.webp" alt="Fans_logo"><br>Dunia</td>
+                    <td style="background-color: #8f289c;"><img src="DC5_Favorites_Team_Logo.webp" alt="Favorites_logo"><br>Ally</td>
+                    <td style="background-color: #8aaa00;"><img src="DC5_Merge_Logo.webp" alt="DC5_Merge_Logo"><br>Ara</td>
+                    <td style="background-color: #8aaa00;"><img src="DC5_Merge_Logo.webp" alt="DC5_Merge_Logo"><br>Rosa María</td>
+                    <td style="background-color: #8aaa00;"><img src="DC5_Merge_Logo.webp" alt="DC5_Merge_Logo"><br>Tom</td>
+                    <td style="background-color: #8aaa00;"><img src="DC5_Merge_Logo.webp" alt="DC5_Merge_Logo"><br>Ren</td>
+                    <td style="background-color: #8aaa00;"><img src="DC5_Merge_Logo.webp" alt="DC5_Merge_Logo"><br>Nura</td>
+                    <td style="background-color: #8aaa00;"><img src="DC5_Merge_Logo.webp" alt="DC5_Merge_Logo"><br>Fiore</td>
+                    <td><i>Tie</i></td>
+                    <td style="background-color: #8aaa00;"><img src="DC5_Merge_Logo.webp" alt="DC5_Merge_Logo"><br>Gabby</td>
+                    <td style="background-color: #8aaa00;"><img src="DC5_Merge_Logo.webp" alt="DC5_Merge_Logo"><br>Spencer</td>
+                    <td style="background-color: #8aaa00;"><img src="DC5_Merge_Logo.webp" alt="DC5_Merge_Logo"><br>Oliwia</td>
+                    <td style="background-color: #8aaa00;"><img src="DC5_Merge_Logo.webp" alt="DC5_Merge_Logo"><br>Benji</td>
+                    <td rowspan="2" style="background-color: #8aaa00;"><img src="DC5_Merge_Logo.webp" alt="DC5_Merge_Logo"><br>TBA</td>
+                    <td rowspan="2" style="background-color: #8aaa00;"><img src="DC5_Merge_Logo.webp" alt="DC5_Merge_Logo"><br>TBA</td>
+                    <td rowspan="2" style="background-color: #8aaa00;"><img src="DC5_Merge_Logo.webp" alt="DC5_Merge_Logo"><br>TBA</td>
+                </tr>
+                <tr style="border-bottom: 4px solid #000;">
+                    <th colspan="4">Vote</th>
+                    <td>10-2</td>
+                    <td>7-5</td>
+                    <td>6-5</td>
+                    <td>6-4</td>
+                    <td colspan="2">5-5-2</td>
+                    <td>7-3</td>
+                    <td>5-0</td>
+                    <td>8-3</td>
+                    <td>7-1</td>
+                    <td>6-1</td>
+                    <td>5-3-2</td>
+                    <td>4-3-2</td>
+                    <td>3-1-1-1</td>
+                    <td>4-3-1</td>
+                    <td>6-5-1</td>
+                    <td>6-4-2</td>
+                    <td>5-4-2</td>
+                    <td>7-3</td>
+                    <td>6-3</td>
+                    <td>5-3</td>
+                    <td>3-3</td>
+                    <td>3-1</td>
+                    <td>2-1-0</td>
+                    <td>3-2</td>
+                    <td>4-3-2</td>
+                </tr>
+                <tr>
+                    <th colspan="4">Voter</th>
+                    <th colspan="26">Votes</th>
+                    <td colspan="3"><b>Final Challenge</b></td>
+                </tr>
+                <tr>
+                    <th style="background-color: #8f289c;"></th>
+                    <th style="background-color: #8f289c;"></th>
+                    <th style="background-color: #8aaa00;"></th>
+                    <th>Lake</th>
+                    <td></td>
+                    <td>Fiore</td>
+                    <td></td>
+                    <td></td>
+                    <td colspan="2">Fiore</td>
+                    <td>Alec</td>
+                    <td></td>
+                    <td>Benji</td>
+                    <td></td>
+                    <td></td>
+                    <td>Benji</td>
+                    <td>Bruno</td>
+                    <td></td>
+                    <td>Spencer</td>
+                    <td>Fiore</td>
+                    <td>Spencer</td>
+                    <td>Natalia</td>
+                    <td>Ren</td>
+                    <td>Nura</td>
+                    <td>Fiore</td>
+                    <td>Gabby</td>
+                    <td><i>Ineligible</i></td>
+                    <td><s>Natalia</s></td>
+                    <td>Oliwia</td>
+                    <td>-</td>
+                </tr>
+                <tr>
+                    <th style="background-color: #8f289c;"></th>
+                    <th style="background-color: #8f289c;"></th>
+                    <th style="background-color: #8aaa00;"></th>
+                    <th>Natalia</th>
+                    <td></td>
+                    <td>Aiden</td>
+                    <td></td>
+                    <td></td>
+                    <td colspan="2">Alec</td>
+                    <td>Alec</td>
+                    <td></td>
+                    <td>Anastasia</td>
+                    <td></td>
+                    <td></td>
+                    <td>Rosa María</td>
+                    <td>Rosa María</td>
+                    <td></td>
+                    <td>Ally</td>
+                    <td>Ara</td>
+                    <td>Rosa María</td>
+                    <td>Spencer</td>
+                    <td>Lake</td>
+                    <td>Nura</td>
+                    <td>Sam</td>
+                    <td colspan="2"><i>None</i></td>
+                    <td>Lake</td>
+                    <td>Oliwia</td>
+                    <td>-</td>
+                </tr>
+                <tr>
+                    <th style="background-color: #fbdb17;"></th>
+                    <th style="background-color: #fbdb17;"></th>
+                    <th style="background-color: #8aaa00;"></th>
+                    <th>Sam</th>
+                    <td>Oliwia</td>
+                    <td></td>
+                    <td>Ernesto</td>
+                    <td>Manu</td>
+                    <td colspan="2"></td>
+                    <td></td>
+                    <td>Finn</td>
+                    <td></td>
+                    <td>Aiden</td>
+                    <td>Evie</td>
+                    <td></td>
+                    <td></td>
+                    <td>Dunia</td>
+                    <td></td>
+                    <td>Ara</td>
+                    <td>Tom</td>
+                    <td>Natalia</td>
+                    <td>Ren</td>
+                    <td>Nura</td>
+                    <td>Fiore</td>
+                    <td>Gabby</td>
+                    <td>Gabby</td>
+                    <td>Spencer</td>
+                    <td>Oliwia</td>
+                    <td>-</td>
+                </tr>
+                <tr>
+                    <th style="background-color: #8f289c; color: #8f289c;">.</th>
+                    <th style="background-color: #8f289c; color: #8f289c;">.</th>
+                    <th style="background-color: #8aaa00; color: #8aaa00;">.</th>
+                    <th>Benji</th>
+                    <td></td>
+                    <td>Aiden</td>
+                    <td></td>
+                    <td></td>
+                    <td colspan="2">Alec</td>
+                    <td>Alec</td>
+                    <td></td>
+                    <td>Anastasia</td>
+                    <td></td>
+                    <td></td>
+                    <td>Rosa María</td>
+                    <td colspan="4" style="background-color: #8f8f8f;"></td>
+                    <td>Rosa María</td>
+                    <td>Tom</td>
+                    <td>Ren</td>
+                    <td>Natalia</td>
+                    <td>Fiore</td>
+                    <td>Lake</td>
+                    <td>Lake</td>
+                    <td><s>Natalia</s></td>
+                    <td>Natalia</td>
+                    <td><i>Eliminated</i></td>
+                </tr>
+                <tr>
+                    <th style="background-color: #fbdb17;"></th>
+                    <th style="background-color: #fbdb17;"></th>
+                    <th style="background-color: #8aaa00;"></th>
+                    <th>Oliwia</th>
+                    <td>Sam</td>
+                    <td></td>
+                    <td>Evie</td>
+                    <td>Manu</td>
+                    <td colspan="2"></td>
+                    <td></td>
+                    <td>Finn</td>
+                    <td></td>
+                    <td>Aiden</td>
+                    <td>Evie</td>
+                    <td></td>
+                    <td></td>
+                    <td>Dunia</td>
+                    <td></td>
+                    <td>Ara</td>
+                    <td>Rosa María</td>
+                    <td>Tom</td>
+                    <td>Ren</td>
+                    <td>Natalia</td>
+                    <td>Fiore</td>
+                    <td>Lake</td>
+                    <td>Gabby</td>
+                    <td>Spencer</td>
+                    <td>Natalia</td>
+                    <td>Natalia</td>
+                    <td colspan="3" style="background-color: #8f8f8f;"></td>
+                </tr>
+                <tr>
+                    <th style="background-color: #8f289c;"></th>
+                    <th style="background-color: #8f289c;"></th>
+                    <th style="background-color: #8aaa00;"></th>
+                    <th>Spencer</th>
+                    <td></td>
+                    <td>Aiden</td>
+                    <td></td>
+                    <td></td>
+                    <td colspan="2">Tom</td>
+                    <td>Tom</td>
+                    <td></td>
+                    <td>Anastasia</td>
+                    <td></td>
+                    <td></td>
+                    <td>Benji</td>
+                    <td>Bruno</td>
+                    <td></td>
+                    <td>Tom</td>
+                    <td>Fiore</td>
+                    <td>Tom</td>
+                    <td>Natalia</td>
+                    <td>Ren</td>
+                    <td>Nura</td>
+                    <td>Fiore</td>
+                    <td>Gabby</td>
+                    <td>Gabby</td>
+                    <td><s>Natalia</s></td>
+                    <td colspan="1" style="background-color: #8f8f8f;"></td>
+                    <td>Benji</td>
+                    <td colspan="3" style="background-color: #8f8f8f;"></td>
+                </tr>
+                <tr>
+                    <th style="background-color: #8f289c;"></th>
+                    <th style="background-color: #8f289c;"></th>
+                    <th style="background-color: #8aaa00;"></th>
+                    <th>Gabby</th>
+                    <td></td>
+                    <td>Fiore</td>
+                    <td></td>
+                    <td></td>
+                    <td colspan="2">Alec</td>
+                    <td>Alec</td>
+                    <td></td>
+                    <td>Anastasia</td>
+                    <td></td>
+                    <td></td>
+                    <td>Fiore</td>
+                    <td>Spencer</td>
+                    <td></td>
+                    <td>Ally</td>
+                    <td>Fiore</td>
+                    <td>Spencer</td>
+                    <td>Natalia</td>
+                    <td>Ren</td>
+                    <td>Nura</td>
+                    <td>Sam</td>
+                    <td>Lake</td>
+                    <td><i>Ineligible</i></td>
+                    <td colspan="2" style="background-color: #8f8f8f;"></td>
+                    <td>Benji</td>
+                    <td colspan="3" style="background-color: #8f8f8f;"></td>
+                </tr>
+                <tr>
+                    <th style="background-color: #8f289c;"></th>
+                    <th style="background-color: #8f289c;"></th>
+                    <th style="background-color: #8aaa00;"></th>
+                    <th>Fiore</th>
+                    <td></td>
+                    <td>Aiden</td>
+                    <td></td>
+                    <td></td>
+                    <td colspan="2">Tom</td>
+                    <td>Tom</td>
+                    <td></td>
+                    <td>Anastasia</td>
+                    <td></td>
+                    <td></td>
+                    <td>Rosa María</td>
+                    <td>Rosa María</td>
+                    <td></td>
+                    <td>Ally</td>
+                    <td>Ara</td>
+                    <td>Rosa María</td>
+                    <td>Tom</td>
+                    <td>Lake</td>
+                    <td>Nura</td>
+                    <td>Sam</td>
+                    <td colspan="4" style="background-color: #8f8f8f;"></td>
+                    <td>Benji</td>
+                    <td colspan="3" style="background-color: #8f8f8f;"></td>
+                </tr>
+                <tr>
+                    <th style="background-color: #fbdb17;"></th>
+                    <th style="background-color: #fbdb17;"></th>
+                    <th style="background-color: #8aaa00;"></th>
+                    <th>Nura</th>
+                    <td>Aubrey</td>
+                    <td></td>
+                    <td>Evie</td>
+                    <td>Evie</td>
+                    <td colspan="2"></td>
+                    <td></td>
+                    <td>Finn</td>
+                    <td></td>
+                    <td>Aiden</td>
+                    <td>Evie</td>
+                    <td></td>
+                    <td></td>
+                    <td>Ren</td>
+                    <td></td>
+                    <td>Ara</td>
+                    <td>Rosa María</td>
+                    <td>Tom</td>
+                    <td>Ren</td>
+                    <td>Natalia</td>
+                    <td colspan="5" style="background-color: #8f8f8f;"></td>
+                    <td>Lake</td>
+                    <td colspan="3" style="background-color: #8f8f8f;"></td>
+                </tr>
+                <tr>
+                    <th style="background-color: #fbdb17;"></th>
+                    <th style="background-color: #fbdb17;"></th>
+                    <th style="background-color: #8aaa00;"></th>
+                    <th>Ren</th>
+                    <td>Aubrey</td>
+                    <td></td>
+                    <td>Evie</td>
+                    <td>Evie</td>
+                    <td colspan="2"></td>
+                    <td></td>
+                    <td>Finn</td>
+                    <td></td>
+                    <td>Aiden</td>
+                    <td>Evie</td>
+                    <td></td>
+                    <td></td>
+                    <td>Nura</td>
+                    <td></td>
+                    <td>Ara</td>
+                    <td>Rosa María</td>
+                    <td>Tom</td>
+                    <td>Lake</td>
+                    <td colspan="6" style="background-color: #8f8f8f;"></td>
+                    <td>Lake</td>
+                    <td colspan="3" style="background-color: #8f8f8f;"></td>
+                </tr>
+                <tr>
+                    <th style="background-color: #8f289c;"></th>
+                    <th style="background-color: #8f289c;"></th>
+                    <th style="background-color: #8aaa00;"></th>
+                    <th>Tom</th>
+                    <td></td>
+                    <td>Fiore</td>
+                    <td></td>
+                    <td></td>
+                    <td colspan="2"><i>Ineligible</i></td>
+                    <td><i>Ineligible</i></td>
+                    <td></td>
+                    <td>Anastasia</td>
+                    <td></td>
+                    <td></td>
+                    <td>Fiore</td>
+                    <td>Spencer</td>
+                    <td></td>
+                    <td>Ally</td>
+                    <td>Fiore</td>
+                    <td>Spencer</td>
+                    <td>Spencer</td>
+                    <td colspan="7" style="background-color: #8f8f8f;"></td>
+                    <td>Benji</td>
+                    <td colspan="3" style="background-color: #8f8f8f;"></td>
+                </tr>
+                <tr>
+                    <th style="background-color: #8f289c;"></th>
+                    <th style="background-color: #8f289c;"></th>
+                    <th style="background-color: #8aaa00;"></th>
+                    <th>Rosa María</th>
+                    <td></td>
+                    <td>Fiore</td>
+                    <td></td>
+                    <td></td>
+                    <td colspan="2">Fiore</td>
+                    <td>Alec</td>
+                    <td></td>
+                    <td>Benji</td>
+                    <td></td>
+                    <td></td>
+                    <td>Benji</td>
+                    <td>Bruno</td>
+                    <td></td>
+                    <td>Tom</td>
+                    <td>Fiore</td>
+                    <td>Spencer</td>
+                    <td colspan="8" style="background-color: #8f8f8f;"></td>
+                    <td>Natalia</td>
+                    <td colspan="3" style="background-color: #8f8f8f;"></td>
+                </tr>
+                <tr>
+                    <th style="background-color: #fbdb17;"></th>
+                    <th style="background-color: #fbdb17;"></th>
+                    <th style="background-color: #8aaa00;"></th>
+                    <th>Ara</th>
+                    <td>Aubrey</td>
+                    <td></td>
+                    <td>Ernesto</td>
+                    <td>Manu</td>
+                    <td colspan="2"></td>
+                    <td></td>
+                    <td><s>Oliwia</s></td>
+                    <td></td>
+                    <td>Aiden</td>
+                    <td>Evie</td>
+                    <td></td>
+                    <td></td>
+                    <td>Dunia</td>
+                    <td></td>
+                    <td>Nura</td>
+                    <td colspan="9" style="background-color: #8f8f8f;"></td>
+                    <td>Natalia</td>
+                    <td colspan="3" style="background-color: #8f8f8f;"></td>
+                </tr>
+                <tr>
+                    <th style="background-color: #8f289c;"></th>
+                    <th style="background-color: #8f289c;"></th>
+                    <th colspan="2">Ally</th>
+                    <td></td>
+                    <td>Aiden</td>
+                    <td></td>
+                    <td></td>
+                    <td colspan="2">Alec</td>
+                    <td>Alec</td>
+                    <td></td>
+                    <td>Anastasia</td>
+                    <td></td>
+                    <td></td>
+                    <td>Benji</td>
+                    <td>Bruno</td>
+                    <td></td>
+                    <td>Tom</td>
+                    <td colspan="15" style="background-color: #8f8f8f;"></td>
+                </tr>
+                <tr>
+                    <th style="background-color: #fbdb17;"></th>
+                    <th style="background-color: #fbdb17;"></th>
+                    <th colspan="2">Dunia</th>
+                    <td>Aubrey</td>
+                    <td></td>
+                    <td>Evie</td>
+                    <td>Evie</td>
+                    <td colspan="2"></td>
+                    <td></td>
+                    <td>Finn</td>
+                    <td></td>
+                    <td>Aiden</td>
+                    <td>Evie</td>
+                    <td></td>
+                    <td></td>
+                    <td>Ara</td>
+                    <td colspan="16" style="background-color: #8f8f8f;"></td>
+                </tr>
+                <tr>
+                    <th style="background-color: #fbdb17;"></th>
+                    <th style="background-color: #8f289c;"></th>
+                    <th colspan="2">Bruno</th>
+                    <td>Aubrey</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td colspan="2">Tom</td>
+                    <td>Tom</td>
+                    <td></td>
+                    <td>Anastasia</td>
+                    <td></td>
+                    <td></td>
+                    <td>Benji</td>
+                    <td>Rosa María</td>
+                    <td colspan="17" style="background-color: #8f8f8f;"></td>
+                </tr>
+                <tr>
+                    <th style="background-color: #fbdb17;"></th>
+                    <th style="background-color: #fbdb17;"></th>
+                    <th colspan="2">Evie</th>
+                    <td>Aubrey</td>
+                    <td></td>
+                    <td>Ernesto</td>
+                    <td>Manu</td>
+                    <td colspan="2"></td>
+                    <td></td>
+                    <td><s>Oliwia</s></td>
+                    <td></td>
+                    <td>Aiden</td>
+                    <td>Ren</td>
+                    <td colspan="18" style="background-color: #8f8f8f;"></td>
+                </tr>
+                <tr>
+                    <th style="background-color: #8f289c;"></th>
+                    <th style="background-color: #fbdb17;"></th>
+                    <th colspan="2">Aiden</th>
+                    <td></td>
+                    <td>Fiore</td>
+                    <td>Ernesto</td>
+                    <td>Manu</td>
+                    <td colspan="2"></td>
+                    <td></td>
+                    <td><s>Oliwia</s></td>
+                    <td></td>
+                    <td>Oliwia</td>
+                    <td colspan="19" style="background-color: #8f8f8f;"></td>
+                </tr>
+                <tr>
+                    <th style="background-color: #8f289c;"></th>
+                    <th style="background-color: #8f289c;"></th>
+                    <th colspan="2">Anastasia</th>
+                    <td></td>
+                    <td>Aiden</td>
+                    <td></td>
+                    <td></td>
+                    <td colspan="2">Alec</td>
+                    <td>Alec</td>
+                    <td></td>
+                    <td>Benji</td>
+                    <td colspan="20" style="background-color: #8f8f8f;"></td>
+                </tr>
+                <tr>
+                    <th style="background-color: #fbdb17;"></th>
+                    <th style="background-color: #fbdb17;"></th>
+                    <th colspan="2">Finn</th>
+                    <td>Aubrey</td>
+                    <td></td>
+                    <td>Ernesto</td>
+                    <td>Manu</td>
+                    <td colspan="2"></td>
+                    <td></td>
+                    <td><s>Oliwia</s></td>
+                    <td colspan="21" style="background-color: #8f8f8f;"></td>
+                </tr>
+                <tr>
+                    <th style="background-color: #8f289c;"></th>
+                    <th style="background-color: #8f289c;"></th>
+                    <th colspan="2">Alec</th>
+                    <td></td>
+                    <td>Aiden</td>
+                    <td></td>
+                    <td></td>
+                    <td>Tom</td>
+                    <td>Tom</td>
+                    <td><i>Ineligible</i></td>
+                    <td colspan="22" style="background-color: #8f8f8f;"></td>
+                </tr>
+                <tr>
+                    <th style="background-color: #fbdb17;"></th>
+                    <th style="background-color: #fbdb17;"></th>
+                    <th colspan="2">Manu</th>
+                    <td>Aubrey</td>
+                    <td></td>
+                    <td>Ernesto</td>
+                    <td>Evie</td>
+                    <td colspan="25" style="background-color: #8f8f8f;"></td>
+                </tr>
+                <tr>
+                    <th style="background-color: #fbdb17;"></th>
+                    <th style="background-color: #fbdb17;"></th>
+                    <th colspan="2">Ernesto</th>
+                    <td>Aubrey</td>
+                    <td></td>
+                    <td>Evie</td>
+                    <td colspan="26" style="background-color: #8f8f8f;"></td>
+                </tr>
+                <tr>
+                    <th style="background-color: #fbdb17;"></th>
+                    <th colspan="3">Aubrey</th>
+                    <td>Sam</td>
+                    <td colspan="28" style="background-color: #8f8f8f;"></td>
+                </tr>
+            </thead>
+        </table>
+        </div>
+    </div>
+</body>
+</html>
